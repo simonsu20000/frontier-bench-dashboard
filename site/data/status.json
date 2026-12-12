@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-12T05:58:05Z",
+ "generated_at": "2026-12-12T14:55:21Z",
  "sources": [
   {
    "id": "epoch",
@@ -7,7 +7,7 @@
    "url": "https://epoch.ai/benchmarks",
    "license": "CC BY 4.0",
    "status": "ok",
-   "fetched_at": "2026-12-12T05:58:02Z",
+   "fetched_at": "2026-12-12T14:55:18Z",
    "upstream_updated_at": "2026-12-12",
    "records": 7192,
    "consecutive_failures": 0,
@@ -22,7 +22,7 @@
    "url": "https://lmarena.ai/leaderboard/text",
    "license": "CC BY 4.0",
    "status": "ok",
-   "fetched_at": "2026-12-12T05:58:04Z",
+   "fetched_at": "2026-12-12T14:55:19Z",
    "upstream_updated_at": "2026-11-22",
    "records": 427,
    "consecutive_failures": 0,
@@ -37,7 +37,7 @@
    "url": "https://www.swebench.com/",
    "license": "CC BY-NC 4.0",
    "status": "ok",
-   "fetched_at": "2026-12-12T05:58:04Z",
+   "fetched_at": "2026-12-12T14:55:20Z",
    "upstream_updated_at": "2026-02-26",
    "records": 180,
    "consecutive_failures": 0,
@@ -52,7 +52,7 @@
    "url": "https://arcprize.org/leaderboard",
    "license": "ARC Prize Foundation (attribution)",
    "status": "ok",
-   "fetched_at": "2026-12-12T05:58:04Z",
+   "fetched_at": "2026-12-12T14:55:21Z",
    "upstream_updated_at": "2026-12-09",
    "records": 802,
    "consecutive_failures": 0,
@@ -70,8 +70,8 @@
    "fetched_at": "2026-10-18T18:42:34Z",
    "upstream_updated_at": "2026-06-25",
    "records": 70,
-   "consecutive_failures": 193,
-   "error": "HTTPError: 404 Client Error: Not Found for url: https://livebench.ai/table_2026_06_25.csv",
+   "consecutive_failures": 194,
+   "error": "HTTPError: 403 Client Error: rate limit exceeded for url: https://api.github.com/repos/LiveBench/livebench.github.io/contents/public",
    "stale": true,
    "stale_after_days": 120,
    "not_modified": false
@@ -82,7 +82,7 @@
    "url": "https://aider.chat/docs/leaderboards/",
    "license": "Apache-2.0 (aider repo)",
    "status": "ok",
-   "fetched_at": "2026-12-12T05:58:05Z",
+   "fetched_at": "2026-12-12T14:55:21Z",
    "upstream_updated_at": "2025-10-03",
    "records": 69,
    "consecutive_failures": 0,
@@ -119,8 +119,7 @@
   "200 https://arcprize.org/media/data/leaderboard/v2.json (181243 bytes)",
   "200 https://arcprize.org/media/data/leaderboard/v3.json (95866 bytes)",
   "200 https://arcprize.org/media/data/models.json (209649 bytes)",
-  "200 https://api.github.com/repos/LiveBench/livebench.github.io/contents/public (27055 bytes)",
-  "attempt 1 failed for https://livebench.ai/table_2026_06_25.csv: 404 Client Error: Not Found for url: https://livebench.ai/table_2026_06_25.csv",
+  "attempt 1 failed for https://api.github.com/repos/LiveBench/livebench.github.io/contents/public: 403 Client Error: rate limit exceeded for url: https://api.github.com/repos/LiveBench/livebench.github.io/contents/public",
   "304 https://raw.githubusercontent.com/Aider-AI/aider/main/aider/website/_data/polyglot_leaderboard.yml"
  ]
 }
