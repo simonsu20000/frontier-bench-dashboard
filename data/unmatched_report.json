@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-16T07:43:30Z",
+ "generated_at": "2026-12-16T18:59:37Z",
  "models": [
   {
    "source": "lmarena",
@@ -11,11 +11,11 @@
    ],
    "suggestions": [
     {
-     "model_id": "qwen3-8-max-0902",
+     "model_id": "qwen-3-8-max",
      "similarity": 1.0
     },
     {
-     "model_id": "qwen-3-8-max",
+     "model_id": "qwen3-8-max-0902",
      "similarity": 1.0
     },
     {
@@ -84,11 +84,11 @@
      "similarity": 0.6
     },
     {
-     "model_id": "grok-4-20",
+     "model_id": "grok-4",
      "similarity": 0.5
     },
     {
-     "model_id": "grok-4",
+     "model_id": "grok-4-20",
      "similarity": 0.5
     }
    ]
@@ -194,11 +194,11 @@
    ],
    "suggestions": [
     {
-     "model_id": "deepseek-v4-pro-0813",
+     "model_id": "deepseek-v4-pro",
      "similarity": 0.75
     },
     {
-     "model_id": "deepseek-v4-pro",
+     "model_id": "deepseek-v4-pro-0813",
      "similarity": 0.75
     },
     {
@@ -217,7 +217,7 @@
    ],
    "suggestions": [
     {
-     "model_id": "gpt-3-5-turbo-nov-2023",
+     "model_id": "gpt-3-5-turbo-jun-2023",
      "similarity": 0.75
     },
     {
@@ -225,7 +225,7 @@
      "similarity": 0.75
     },
     {
-     "model_id": "gpt-3-5-turbo-instruct",
+     "model_id": "gpt-3-5-turbo-nov-2023",
      "similarity": 0.75
     }
    ]
@@ -260,15 +260,15 @@
    ],
    "suggestions": [
     {
-     "model_id": "gpt-4o-mar-2025",
-     "similarity": 1.0
-    },
-    {
      "model_id": "gpt-4o-jan-2025",
      "similarity": 1.0
     },
     {
      "model_id": "gpt-4o-nov-2024",
+     "similarity": 1.0
+    },
+    {
+     "model_id": "gpt-4o-mar-2025",
      "similarity": 1.0
     }
    ]
@@ -438,11 +438,11 @@
    ],
    "suggestions": [
     {
-     "model_id": "deepseek-v3-2",
+     "model_id": "deepseek-v3-2-exp",
      "similarity": 1.0
     },
     {
-     "model_id": "deepseek-v3-2-exp",
+     "model_id": "deepseek-v3-2",
      "similarity": 1.0
     },
     {
@@ -461,11 +461,11 @@
    ],
    "suggestions": [
     {
-     "model_id": "deepseek-v3-2",
+     "model_id": "deepseek-v3-2-exp",
      "similarity": 1.0
     },
     {
-     "model_id": "deepseek-v3-2-exp",
+     "model_id": "deepseek-v3-2",
      "similarity": 1.0
     },
     {
@@ -484,11 +484,11 @@
    ],
    "suggestions": [
     {
-     "model_id": "deepseek-v3-2",
+     "model_id": "deepseek-v3-2-exp",
      "similarity": 1.0
     },
     {
-     "model_id": "deepseek-v3-2-exp",
+     "model_id": "deepseek-v3-2",
      "similarity": 1.0
     },
     {
@@ -507,11 +507,11 @@
    ],
    "suggestions": [
     {
-     "model_id": "qwen3-235b-a22b-instruct-jul-2025",
+     "model_id": "qwen3-235b-a22b",
      "similarity": 1.0
     },
     {
-     "model_id": "qwen3-235b-a22b",
+     "model_id": "qwen3-235b-a22b-instruct-jul-2025",
      "similarity": 1.0
     },
     {
@@ -530,11 +530,11 @@
    ],
    "suggestions": [
     {
-     "model_id": "deepseek-v3-2",
+     "model_id": "deepseek-v3-2-exp",
      "similarity": 1.0
     },
     {
-     "model_id": "deepseek-v3-2-exp",
+     "model_id": "deepseek-v3-2",
      "similarity": 1.0
     },
     {
@@ -553,11 +553,11 @@
    ],
    "suggestions": [
     {
-     "model_id": "deepseek-r1",
+     "model_id": "deepseek-r1-may-2025",
      "similarity": 1.0
     },
     {
-     "model_id": "deepseek-r1-may-2025",
+     "model_id": "deepseek-r1",
      "similarity": 1.0
     },
     {
@@ -576,11 +576,11 @@
    ],
    "suggestions": [
     {
-     "model_id": "kimi-k2-sep-2025",
+     "model_id": "kimi-k2-jul-2025",
      "similarity": 0.75
     },
     {
-     "model_id": "kimi-k2-jul-2025",
+     "model_id": "kimi-k2-sep-2025",
      "similarity": 0.75
     },
     {
@@ -599,11 +599,11 @@
    ],
    "suggestions": [
     {
-     "model_id": "kimi-k2-sep-2025",
+     "model_id": "kimi-k2-jul-2025",
      "similarity": 0.75
     },
     {
-     "model_id": "kimi-k2-jul-2025",
+     "model_id": "kimi-k2-sep-2025",
      "similarity": 0.75
     },
     {
@@ -642,11 +642,11 @@
    ],
    "suggestions": [
     {
-     "model_id": "qwen3-235b-a22b-instruct-jul-2025",
+     "model_id": "qwen3-235b-a22b",
      "similarity": 0.75
     },
     {
-     "model_id": "qwen3-235b-a22b",
+     "model_id": "qwen3-235b-a22b-instruct-jul-2025",
      "similarity": 0.75
     },
     {
@@ -721,11 +721,11 @@
    ],
    "suggestions": [
     {
-     "model_id": "qwen3-235b-a22b-instruct-jul-2025",
+     "model_id": "qwen3-235b-a22b",
      "similarity": 1.0
     },
     {
-     "model_id": "qwen3-235b-a22b",
+     "model_id": "qwen3-235b-a22b-instruct-jul-2025",
      "similarity": 1.0
     },
     {
@@ -773,11 +773,11 @@
    ],
    "suggestions": [
     {
-     "model_id": "deepseek-r1",
+     "model_id": "deepseek-r1-may-2025",
      "similarity": 1.0
     },
     {
-     "model_id": "deepseek-r1-may-2025",
+     "model_id": "deepseek-r1",
      "similarity": 1.0
     },
     {
@@ -833,11 +833,11 @@
      "similarity": 0.8
     },
     {
-     "model_id": "qwen3-235b-a22b-instruct-jul-2025",
+     "model_id": "qwen3-235b-a22b",
      "similarity": 0.6
     },
     {
-     "model_id": "qwen3-235b-a22b",
+     "model_id": "qwen3-235b-a22b-instruct-jul-2025",
      "similarity": 0.6
     }
    ]
@@ -960,7 +960,7 @@
      "similarity": 1.0
     },
     {
-     "model_id": "gemini-2-5-flash-sep-2025",
+     "model_id": "gemini-2-5-flash-may-2025",
      "similarity": 0.833
     }
    ]
@@ -990,11 +990,11 @@
    ],
    "suggestions": [
     {
-     "model_id": "glm-4",
+     "model_id": "glm-4-0520",
      "similarity": 0.667
     },
     {
-     "model_id": "glm-4-0520",
+     "model_id": "glm-4",
      "similarity": 0.667
     },
     {
@@ -1021,7 +1021,7 @@
      "similarity": 1.0
     },
     {
-     "model_id": "gemini-2-5-flash-sep-2025",
+     "model_id": "gemini-2-5-flash-may-2025",
      "similarity": 0.833
     }
    ]
@@ -1036,11 +1036,11 @@
    ],
    "suggestions": [
     {
-     "model_id": "qwen3-235b-a22b-instruct-jul-2025",
+     "model_id": "qwen3-235b-a22b",
      "similarity": 1.0
     },
     {
-     "model_id": "qwen3-235b-a22b",
+     "model_id": "qwen3-235b-a22b-instruct-jul-2025",
      "similarity": 1.0
     },
     {
@@ -1059,11 +1059,11 @@
    ],
    "suggestions": [
     {
-     "model_id": "claude-3-5-sonnet",
+     "model_id": "claude-3-5-sonnet-october-2024",
      "similarity": 1.0
     },
     {
-     "model_id": "claude-3-5-sonnet-october-2024",
+     "model_id": "claude-3-5-sonnet",
      "similarity": 1.0
     },
     {
@@ -1222,11 +1222,11 @@
    ],
    "suggestions": [
     {
-     "model_id": "glm-4",
+     "model_id": "glm-4-0520",
      "similarity": 0.667
     },
     {
-     "model_id": "glm-4-0520",
+     "model_id": "glm-4",
      "similarity": 0.667
     },
     {
@@ -1249,11 +1249,11 @@
      "similarity": 1.0
     },
     {
-     "model_id": "gemini-1-5-pro-feb-2024",
+     "model_id": "gemini-1-5-pro-sept-2024",
      "similarity": 1.0
     },
     {
-     "model_id": "gemini-1-5-pro-sept-2024",
+     "model_id": "gemini-1-5-pro-feb-2024",
      "similarity": 1.0
     }
    ]
@@ -1372,11 +1372,11 @@
      "similarity": 1.0
     },
     {
-     "model_id": "gpt-4o-jan-2025",
+     "model_id": "gpt-4o-mar-2025",
      "similarity": 1.0
     },
     {
-     "model_id": "gpt-4o-mar-2025",
+     "model_id": "gpt-4o-nov-2024",
      "similarity": 1.0
     }
    ]
@@ -1414,11 +1414,11 @@
    ],
    "suggestions": [
     {
-     "model_id": "claude-3-5-sonnet",
+     "model_id": "claude-3-5-sonnet-october-2024",
      "similarity": 1.0
     },
     {
-     "model_id": "claude-3-5-sonnet-october-2024",
+     "model_id": "claude-3-5-sonnet",
      "similarity": 1.0
     },
     {
@@ -1470,11 +1470,11 @@
    ],
    "suggestions": [
     {
-     "model_id": "glm-4",
+     "model_id": "glm-4-0520",
      "similarity": 0.667
     },
     {
-     "model_id": "glm-4-0520",
+     "model_id": "glm-4",
      "similarity": 0.667
     },
     {
@@ -1560,11 +1560,11 @@
      "similarity": 1.0
     },
     {
-     "model_id": "gpt-4o-jan-2025",
+     "model_id": "gpt-4o-mar-2025",
      "similarity": 1.0
     },
     {
-     "model_id": "gpt-4o-mar-2025",
+     "model_id": "gpt-4o-nov-2024",
      "similarity": 1.0
     }
    ]
@@ -1670,7 +1670,7 @@
      "similarity": 1.0
     },
     {
-     "model_id": "gpt-4-jun-2023",
+     "model_id": "gpt-4-mar-2023",
      "similarity": 0.667
     }
    ]
@@ -1689,11 +1689,11 @@
      "similarity": 1.0
     },
     {
-     "model_id": "gemini-1-5-pro-feb-2024",
+     "model_id": "gemini-1-5-pro-sept-2024",
      "similarity": 1.0
     },
     {
-     "model_id": "gemini-1-5-pro-sept-2024",
+     "model_id": "gemini-1-5-pro-feb-2024",
      "similarity": 1.0
     }
    ]
@@ -1716,7 +1716,7 @@
      "similarity": 1.0
     },
     {
-     "model_id": "deepseek-v2-moe-236b-jun-2024",
+     "model_id": "deepseek-v2-moe-236b-may-2024",
      "similarity": 0.667
     }
    ]
@@ -1774,11 +1774,11 @@
    ],
    "suggestions": [
     {
-     "model_id": "glm-4",
+     "model_id": "glm-4-0520",
      "similarity": 0.667
     },
     {
-     "model_id": "glm-4-0520",
+     "model_id": "glm-4",
      "similarity": 0.667
     },
     {
@@ -1914,7 +1914,7 @@
      "similarity": 1.0
     },
     {
-     "model_id": "deepseek-v2-moe-236b-jun-2024",
+     "model_id": "deepseek-v2-moe-236b-may-2024",
      "similarity": 0.667
     }
    ]
@@ -2090,11 +2090,11 @@
    ],
    "suggestions": [
     {
-     "model_id": "gpt-4-jun-2023",
+     "model_id": "gpt-4-mar-2023",
      "similarity": 1.0
     },
     {
-     "model_id": "gpt-4-mar-2023",
+     "model_id": "gpt-4-jun-2023",
      "similarity": 1.0
     },
     {
@@ -2230,11 +2230,11 @@
    ],
    "suggestions": [
     {
-     "model_id": "gpt-4-jun-2023",
+     "model_id": "gpt-4-mar-2023",
      "similarity": 1.0
     },
     {
-     "model_id": "gpt-4-mar-2023",
+     "model_id": "gpt-4-jun-2023",
      "similarity": 1.0
     },
     {
@@ -2276,11 +2276,11 @@
    ],
    "suggestions": [
     {
-     "model_id": "glm-4",
+     "model_id": "glm-4-0520",
      "similarity": 1.0
     },
     {
-     "model_id": "glm-4-0520",
+     "model_id": "glm-4",
      "similarity": 1.0
     },
     {
@@ -2387,7 +2387,7 @@
      "similarity": 0.5
     },
     {
-     "model_id": "gemini-1-5-pro-may-2024",
+     "model_id": "gemini-1-5-pro-sept-2024",
      "similarity": 0.5
     }
    ]
@@ -2442,7 +2442,7 @@
    ],
    "suggestions": [
     {
-     "model_id": "gpt-3-5-turbo-nov-2023",
+     "model_id": "gpt-3-5-turbo-jun-2023",
      "similarity": 1.0
     },
     {
@@ -2450,7 +2450,7 @@
      "similarity": 1.0
     },
     {
-     "model_id": "gpt-3-5-turbo-instruct",
+     "model_id": "gpt-3-5-turbo-nov-2023",
      "similarity": 1.0
     }
    ]
@@ -2473,7 +2473,7 @@
      "similarity": 0.5
     },
     {
-     "model_id": "gemini-1-5-pro-may-2024",
+     "model_id": "gemini-1-5-pro-sept-2024",
      "similarity": 0.5
     }
    ]
@@ -2546,7 +2546,7 @@
    ],
    "suggestions": [
     {
-     "model_id": "gpt-3-5-turbo-nov-2023",
+     "model_id": "gpt-3-5-turbo-jun-2023",
      "similarity": 1.0
     },
     {
@@ -2554,7 +2554,7 @@
      "similarity": 1.0
     },
     {
-     "model_id": "gpt-3-5-turbo-instruct",
+     "model_id": "gpt-3-5-turbo-nov-2023",
      "similarity": 1.0
     }
    ]
@@ -3164,6 +3164,63 @@
   },
   {
    "source": "arcprize",
+   "name": "GPT-6.3 Astra - Provider Adapter (High)",
+   "count": 1,
+   "best_score": 100.0,
+   "benchmarks": [
+    "arc-agi-3"
+   ],
+   "suggestions": [
+    {
+     "model_id": "gpt-6-3-astra",
+     "similarity": 0.667
+    },
+    {
+     "model_id": "gpt-6-astra",
+     "similarity": 0.5
+    }
+   ]
+  },
+  {
+   "source": "arcprize",
+   "name": "GPT-6.3 Astra - Provider Adapter (Max)",
+   "count": 1,
+   "best_score": 100.0,
+   "benchmarks": [
+    "arc-agi-3"
+   ],
+   "suggestions": [
+    {
+     "model_id": "gpt-6-3-astra",
+     "similarity": 0.667
+    },
+    {
+     "model_id": "gpt-6-astra",
+     "similarity": 0.5
+    }
+   ]
+  },
+  {
+   "source": "arcprize",
+   "name": "GPT-6.3 Astra - Provider Adapter (XHigh)",
+   "count": 1,
+   "best_score": 100.0,
+   "benchmarks": [
+    "arc-agi-3"
+   ],
+   "suggestions": [
+    {
+     "model_id": "gpt-6-3-astra",
+     "similarity": 0.667
+    },
+    {
+     "model_id": "gpt-6-astra",
+     "similarity": 0.5
+    }
+   ]
+  },
+  {
+   "source": "arcprize",
    "name": "GPT-6.2 Astra - Provider Adapter (Max)",
    "count": 1,
    "best_score": 99.80414425292128,
@@ -3212,6 +3269,25 @@
     {
      "model_id": "gemini-4-carbon",
      "similarity": 0.6
+    }
+   ]
+  },
+  {
+   "source": "arcprize",
+   "name": "GPT-6.3 Astra - Provider Adapter (Medium)",
+   "count": 1,
+   "best_score": 98.75231222437353,
+   "benchmarks": [
+    "arc-agi-3"
+   ],
+   "suggestions": [
+    {
+     "model_id": "gpt-6-3-astra",
+     "similarity": 0.667
+    },
+    {
+     "model_id": "gpt-6-astra",
+     "similarity": 0.5
     }
    ]
   },
@@ -3640,6 +3716,25 @@
   },
   {
    "source": "arcprize",
+   "name": "GPT-6.3 Astra - Provider Adapter (Low)",
+   "count": 1,
+   "best_score": 85.1504420751538,
+   "benchmarks": [
+    "arc-agi-3"
+   ],
+   "suggestions": [
+    {
+     "model_id": "gpt-6-3-astra",
+     "similarity": 0.667
+    },
+    {
+     "model_id": "gpt-6-astra",
+     "similarity": 0.5
+    }
+   ]
+  },
+  {
+   "source": "arcprize",
    "name": "GPT-6.2 Sol - Provider Adapter (Medium)",
    "count": 1,
    "best_score": 84.75988070307785,
@@ -3700,11 +3795,11 @@
    ],
    "suggestions": [
     {
-     "model_id": "flint-q4-1-gguf",
+     "model_id": "flint",
      "similarity": 1.0
     },
     {
-     "model_id": "flint",
+     "model_id": "flint-q4-1-gguf",
      "similarity": 1.0
     }
    ]
@@ -3874,7 +3969,7 @@
      "similarity": 0.6
     },
     {
-     "model_id": "claude-3-5-sonnet",
+     "model_id": "claude-3-5-sonnet-october-2024",
      "similarity": 0.5
     }
    ]
@@ -3909,11 +4004,11 @@
    ],
    "suggestions": [
     {
-     "model_id": "claude-3-5-sonnet",
+     "model_id": "claude-3-5-sonnet-october-2024",
      "similarity": 0.667
     },
     {
-     "model_id": "claude-3-5-sonnet-october-2024",
+     "model_id": "claude-3-5-sonnet",
      "similarity": 0.667
     },
     {
@@ -4047,11 +4142,11 @@
    ],
    "suggestions": [
     {
-     "model_id": "baichuan2-13b",
+     "model_id": "baichuan2-13b-chat",
      "similarity": 1.0
     },
     {
-     "model_id": "baichuan2-13b-chat",
+     "model_id": "baichuan2-13b",
      "similarity": 1.0
     }
    ]
@@ -4251,11 +4346,11 @@
      "similarity": 1.0
     },
     {
-     "model_id": "gpt-4o-jan-2025",
+     "model_id": "gpt-4o-mar-2025",
      "similarity": 1.0
     },
     {
-     "model_id": "gpt-4o-mar-2025",
+     "model_id": "gpt-4o-nov-2024",
      "similarity": 1.0
     }
    ]
@@ -4297,7 +4392,7 @@
      "similarity": 0.6
     },
     {
-     "model_id": "claude-3-5-sonnet",
+     "model_id": "claude-3-5-sonnet-october-2024",
      "similarity": 0.5
     }
    ]
@@ -4462,11 +4557,11 @@
    ],
    "suggestions": [
     {
-     "model_id": "gpt-4-jun-2023",
+     "model_id": "gpt-4-mar-2023",
      "similarity": 1.0
     },
     {
-     "model_id": "gpt-4-mar-2023",
+     "model_id": "gpt-4-jun-2023",
      "similarity": 1.0
     },
     {
@@ -4489,11 +4584,11 @@
      "similarity": 1.0
     },
     {
-     "model_id": "gpt-4o-jan-2025",
+     "model_id": "gpt-4o-mar-2025",
      "similarity": 1.0
     },
     {
-     "model_id": "gpt-4o-mar-2025",
+     "model_id": "gpt-4o-nov-2024",
      "similarity": 1.0
     }
    ]
@@ -4796,7 +4891,7 @@
      "similarity": 0.6
     },
     {
-     "model_id": "claude-3-5-sonnet",
+     "model_id": "claude-3-5-sonnet-october-2024",
      "similarity": 0.5
     }
    ]
@@ -5026,11 +5121,11 @@
      "similarity": 1.0
     },
     {
-     "model_id": "gemini-1-5-pro-feb-2024",
+     "model_id": "gemini-1-5-pro-sept-2024",
      "similarity": 1.0
     },
     {
-     "model_id": "gemini-1-5-pro-sept-2024",
+     "model_id": "gemini-1-5-pro-feb-2024",
      "similarity": 1.0
     }
    ]
@@ -5068,7 +5163,7 @@
      "similarity": 0.6
     },
     {
-     "model_id": "claude-3-5-sonnet",
+     "model_id": "claude-3-5-sonnet-october-2024",
      "similarity": 0.5
     }
    ]
@@ -5167,7 +5262,7 @@
    ],
    "suggestions": [
     {
-     "model_id": "gpt-3-5-turbo-nov-2023",
+     "model_id": "gpt-3-5-turbo-jun-2023",
      "similarity": 0.75
     },
     {
@@ -5175,7 +5270,7 @@
      "similarity": 0.75
     },
     {
-     "model_id": "gpt-3-5-turbo-instruct",
+     "model_id": "gpt-3-5-turbo-nov-2023",
      "similarity": 0.75
     }
    ]
