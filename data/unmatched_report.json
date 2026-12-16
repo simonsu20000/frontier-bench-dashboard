@@ -1,21 +1,21 @@
 {
- "generated_at": "2026-12-15T12:48:17Z",
+ "generated_at": "2026-12-16T06:00:10Z",
  "models": [
   {
    "source": "lmarena",
    "name": "Qwen3.8-Max",
    "count": 1,
-   "best_score": 1483.516538192489,
+   "best_score": 1484.2859646968936,
    "benchmarks": [
     "lmarena-text"
    ],
    "suggestions": [
     {
-     "model_id": "qwen-3-8-max",
+     "model_id": "qwen3-8-max-0902",
      "similarity": 1.0
     },
     {
-     "model_id": "qwen3-8-max-0902",
+     "model_id": "qwen-3-8-max",
      "similarity": 1.0
     },
     {
@@ -28,7 +28,7 @@
    "source": "lmarena",
    "name": "Grok 4.20 Beta 1",
    "count": 1,
-   "best_score": 1474.7327203184918,
+   "best_score": 1474.8568583154226,
    "benchmarks": [
     "lmarena-text"
    ],
@@ -49,32 +49,9 @@
   },
   {
    "source": "lmarena",
-   "name": "DeepSeek-V4.1-Flash-20260910 (Max)",
-   "count": 1,
-   "best_score": 1474.3740737650662,
-   "benchmarks": [
-    "lmarena-text"
-   ],
-   "suggestions": [
-    {
-     "model_id": "deepseek-v4-1-flash-1017",
-     "similarity": 1.0
-    },
-    {
-     "model_id": "deepseek-v4-1-flash",
-     "similarity": 1.0
-    },
-    {
-     "model_id": "deepseek-v4-flash",
-     "similarity": 0.75
-    }
-   ]
-  },
-  {
-   "source": "lmarena",
    "name": "Qwen3.7-Max-Preview",
    "count": 1,
-   "best_score": 1473.7481554133542,
+   "best_score": 1473.9947814431816,
    "benchmarks": [
     "lmarena-text"
    ],
@@ -97,7 +74,7 @@
    "source": "lmarena",
    "name": "Grok 4.20 Beta (Reasoning, 0309)",
    "count": 1,
-   "best_score": 1472.0555283778347,
+   "best_score": 1472.207257263835,
    "benchmarks": [
     "lmarena-text"
    ],
@@ -107,11 +84,11 @@
      "similarity": 0.6
     },
     {
-     "model_id": "grok-4",
+     "model_id": "grok-4-20",
      "similarity": 0.5
     },
     {
-     "model_id": "grok-4-20",
+     "model_id": "grok-4",
      "similarity": 0.5
     }
    ]
@@ -120,7 +97,7 @@
    "source": "lmarena",
    "name": "Grok 4.20 Multi-Agent Beta (0309)",
    "count": 1,
-   "best_score": 1471.0950525035914,
+   "best_score": 1471.311816027812,
    "benchmarks": [
     "lmarena-text"
    ],
@@ -130,7 +107,7 @@
    "source": "lmarena",
    "name": "ERNIE 5.1",
    "count": 1,
-   "best_score": 1467.3225350537114,
+   "best_score": 1467.1409465091292,
    "benchmarks": [
     "lmarena-text"
    ],
@@ -153,7 +130,7 @@
    "source": "lmarena",
    "name": "Qwen3.5-Max-Preview",
    "count": 1,
-   "best_score": 1465.1795132123036,
+   "best_score": 1465.4083474809167,
    "benchmarks": [
     "lmarena-text"
    ],
@@ -170,9 +147,29 @@
   },
   {
    "source": "lmarena",
+   "name": "MiniMax-M4",
+   "count": 1,
+   "best_score": 1457.979013628222,
+   "benchmarks": [
+    "lmarena-text"
+   ],
+   "suggestions": []
+  },
+  {
+   "source": "lmarena",
+   "name": "Hy3",
+   "count": 1,
+   "best_score": 1457.1002826317895,
+   "benchmarks": [
+    "lmarena-text"
+   ],
+   "suggestions": []
+  },
+  {
+   "source": "lmarena",
    "name": "Dola Seed 2.0 Pro",
    "count": 1,
-   "best_score": 1456.7350354569621,
+   "best_score": 1456.8025052530304,
    "benchmarks": [
     "lmarena-text"
    ],
@@ -189,29 +186,19 @@
   },
   {
    "source": "lmarena",
-   "name": "Hy3",
-   "count": 1,
-   "best_score": 1455.4990095557773,
-   "benchmarks": [
-    "lmarena-text"
-   ],
-   "suggestions": []
-  },
-  {
-   "source": "lmarena",
    "name": "DeepSeek-V4-Pro Preview (High)",
    "count": 1,
-   "best_score": 1454.9527888725918,
+   "best_score": 1454.90992409006,
    "benchmarks": [
     "lmarena-text"
    ],
    "suggestions": [
     {
-     "model_id": "deepseek-v4-pro",
+     "model_id": "deepseek-v4-pro-0813",
      "similarity": 0.75
     },
     {
-     "model_id": "deepseek-v4-pro-0813",
+     "model_id": "deepseek-v4-pro",
      "similarity": 0.75
     },
     {
@@ -224,13 +211,13 @@
    "source": "lmarena",
    "name": "GPT-5.3 Chat",
    "count": 1,
-   "best_score": 1450.2684668814024,
+   "best_score": 1450.4691172303387,
    "benchmarks": [
     "lmarena-text"
    ],
    "suggestions": [
     {
-     "model_id": "gpt-3-5-turbo-instruct",
+     "model_id": "gpt-3-5-turbo-nov-2023",
      "similarity": 0.75
     },
     {
@@ -238,7 +225,7 @@
      "similarity": 0.75
     },
     {
-     "model_id": "gpt-3-5-turbo-mar-2023",
+     "model_id": "gpt-3-5-turbo-instruct",
      "similarity": 0.75
     }
    ]
@@ -247,7 +234,7 @@
    "source": "lmarena",
    "name": "ERNIE-5.0-Preview (1203)",
    "count": 1,
-   "best_score": 1448.8674671056872,
+   "best_score": 1448.6319013123036,
    "benchmarks": [
     "lmarena-text"
    ],
@@ -257,7 +244,7 @@
    "source": "lmarena",
    "name": "ERNIE 5.0 (0110)",
    "count": 1,
-   "best_score": 1445.7103576088193,
+   "best_score": 1445.9378638787796,
    "benchmarks": [
     "lmarena-text"
    ],
@@ -267,13 +254,13 @@
    "source": "lmarena",
    "name": "ChatGPT-4o Latest (20250326)",
    "count": 1,
-   "best_score": 1442.5646402330726,
+   "best_score": 1442.5868239391905,
    "benchmarks": [
     "lmarena-text"
    ],
    "suggestions": [
     {
-     "model_id": "gpt-4o-jan-2025",
+     "model_id": "gpt-4o-nov-2024",
      "similarity": 1.0
     },
     {
@@ -281,7 +268,7 @@
      "similarity": 1.0
     },
     {
-     "model_id": "gpt-4o-nov-2024",
+     "model_id": "gpt-4o-jan-2025",
      "similarity": 1.0
     }
    ]
@@ -290,7 +277,7 @@
    "source": "lmarena",
    "name": "DeepSeek-V4-Flash Preview (High)",
    "count": 1,
-   "best_score": 1439.0803574894946,
+   "best_score": 1439.0961215664631,
    "benchmarks": [
     "lmarena-text"
    ],
@@ -313,7 +300,7 @@
    "source": "lmarena",
    "name": "LongCat-Flash-Chat Exp (2602)",
    "count": 1,
-   "best_score": 1435.7292983352388,
+   "best_score": 1435.9723264519414,
    "benchmarks": [
     "lmarena-text"
    ],
@@ -323,7 +310,7 @@
    "source": "lmarena",
    "name": "Qwen3-Max-Preview",
    "count": 1,
-   "best_score": 1434.4469644788437,
+   "best_score": 1434.377849262403,
    "benchmarks": [
     "lmarena-text"
    ],
@@ -344,24 +331,9 @@
   },
   {
    "source": "lmarena",
-   "name": "Beam 1.0 501B A23B",
-   "count": 1,
-   "best_score": 1433.6888079581163,
-   "benchmarks": [
-    "lmarena-text"
-   ],
-   "suggestions": [
-    {
-     "model_id": "beam-1-0",
-     "similarity": 0.6
-    }
-   ]
-  },
-  {
-   "source": "lmarena",
    "name": "Gemini 3.1 Flash-Lite Preview",
    "count": 1,
-   "best_score": 1433.1207502531904,
+   "best_score": 1433.0111210411544,
    "benchmarks": [
     "lmarena-text"
    ],
@@ -382,9 +354,24 @@
   },
   {
    "source": "lmarena",
+   "name": "Beam 1.0 501B A23B",
+   "count": 1,
+   "best_score": 1432.583390949626,
+   "benchmarks": [
+    "lmarena-text"
+   ],
+   "suggestions": [
+    {
+     "model_id": "beam-1-0",
+     "similarity": 0.6
+    }
+   ]
+  },
+  {
+   "source": "lmarena",
    "name": "MiMo-V2-Omni",
    "count": 1,
-   "best_score": 1430.2337923201785,
+   "best_score": 1430.3991340437356,
    "benchmarks": [
     "lmarena-text"
    ],
@@ -405,24 +392,9 @@
   },
   {
    "source": "lmarena",
-   "name": "NVIDIA-Nemotron-3-Ultra-550B-A55B (NVFP4)",
-   "count": 1,
-   "best_score": 1426.8237186474319,
-   "benchmarks": [
-    "lmarena-text"
-   ],
-   "suggestions": [
-    {
-     "model_id": "nemotron-3-ultra",
-     "similarity": 0.5
-    }
-   ]
-  },
-  {
-   "source": "lmarena",
    "name": "amazon-nova-experimental-chat (26-02-10)",
    "count": 1,
-   "best_score": 1426.68715320327,
+   "best_score": 1427.1544889910685,
    "benchmarks": [
     "lmarena-text"
    ],
@@ -443,9 +415,24 @@
   },
   {
    "source": "lmarena",
+   "name": "NVIDIA-Nemotron-3-Ultra-550B-A55B (NVFP4)",
+   "count": 1,
+   "best_score": 1426.7861925543227,
+   "benchmarks": [
+    "lmarena-text"
+   ],
+   "suggestions": [
+    {
+     "model_id": "nemotron-3-ultra",
+     "similarity": 0.5
+    }
+   ]
+  },
+  {
+   "source": "lmarena",
    "name": "DeepSeek-V3.2-Exp (Thinking)",
    "count": 1,
-   "best_score": 1424.9717466722127,
+   "best_score": 1425.1394100841983,
    "benchmarks": [
     "lmarena-text"
    ],
@@ -468,7 +455,7 @@
    "source": "lmarena",
    "name": "DeepSeek-V3.2",
    "count": 1,
-   "best_score": 1424.7036460026886,
+   "best_score": 1424.9118205971022,
    "benchmarks": [
     "lmarena-text"
    ],
@@ -491,7 +478,7 @@
    "source": "lmarena",
    "name": "DeepSeek-V3.2 (Thinking)",
    "count": 1,
-   "best_score": 1422.7064258051328,
+   "best_score": 1422.5622898684505,
    "benchmarks": [
     "lmarena-text"
    ],
@@ -514,17 +501,17 @@
    "source": "lmarena",
    "name": "Qwen3-235B-A22B-Instruct (2507)",
    "count": 1,
-   "best_score": 1422.2026613977114,
+   "best_score": 1422.192497558002,
    "benchmarks": [
     "lmarena-text"
    ],
    "suggestions": [
     {
-     "model_id": "qwen3-235b-a22b",
+     "model_id": "qwen3-235b-a22b-instruct-jul-2025",
      "similarity": 1.0
     },
     {
-     "model_id": "qwen3-235b-a22b-instruct-jul-2025",
+     "model_id": "qwen3-235b-a22b",
      "similarity": 1.0
     },
     {
@@ -537,7 +524,7 @@
    "source": "lmarena",
    "name": "DeepSeek-V3.2-Exp",
    "count": 1,
-   "best_score": 1421.9179096238427,
+   "best_score": 1421.8499551838736,
    "benchmarks": [
     "lmarena-text"
    ],
@@ -560,17 +547,17 @@
    "source": "lmarena",
    "name": "DeepSeek-R1 (0528)",
    "count": 1,
-   "best_score": 1421.382669434526,
+   "best_score": 1421.4017616439244,
    "benchmarks": [
     "lmarena-text"
    ],
    "suggestions": [
     {
-     "model_id": "deepseek-r1",
+     "model_id": "deepseek-r1-may-2025",
      "similarity": 1.0
     },
     {
-     "model_id": "deepseek-r1-may-2025",
+     "model_id": "deepseek-r1",
      "similarity": 1.0
     },
     {
@@ -583,7 +570,7 @@
    "source": "lmarena",
    "name": "Kimi K2 Preview (0905)",
    "count": 1,
-   "best_score": 1418.6101704361406,
+   "best_score": 1418.4359511447703,
    "benchmarks": [
     "lmarena-text"
    ],
@@ -606,7 +593,7 @@
    "source": "lmarena",
    "name": "Kimi K2 Preview (0711)",
    "count": 1,
-   "best_score": 1418.0597728474074,
+   "best_score": 1418.3364115131524,
    "benchmarks": [
     "lmarena-text"
    ],
@@ -629,7 +616,7 @@
    "source": "lmarena",
    "name": "ERNIE-5.0-Preview (1022)",
    "count": 1,
-   "best_score": 1418.0060477131294,
+   "best_score": 1417.9172912759022,
    "benchmarks": [
     "lmarena-text"
    ],
@@ -639,7 +626,7 @@
    "source": "lmarena",
    "name": "NVIDIA-Nemotron-3.5-Super-VL-120B-A12B (NVFP4)",
    "count": 1,
-   "best_score": 1414.8302746863951,
+   "best_score": 1415.14361506934,
    "benchmarks": [
     "lmarena-text"
    ],
@@ -649,17 +636,17 @@
    "source": "lmarena",
    "name": "Qwen3-VL-235B-A22B-Instruct",
    "count": 1,
-   "best_score": 1413.2214710983083,
+   "best_score": 1413.298234535021,
    "benchmarks": [
     "lmarena-text"
    ],
    "suggestions": [
     {
-     "model_id": "qwen3-235b-a22b",
+     "model_id": "qwen3-235b-a22b-instruct-jul-2025",
      "similarity": 0.75
     },
     {
-     "model_id": "qwen3-235b-a22b-instruct-jul-2025",
+     "model_id": "qwen3-235b-a22b",
      "similarity": 0.75
     },
     {
@@ -672,7 +659,7 @@
    "source": "lmarena",
    "name": "amazon-nova-experimental-chat (26-01-10)",
    "count": 1,
-   "best_score": 1411.8499186185898,
+   "best_score": 1411.4246003556218,
    "benchmarks": [
     "lmarena-text"
    ],
@@ -695,7 +682,7 @@
    "source": "lmarena",
    "name": "Grok 3 Preview (02-24)",
    "count": 1,
-   "best_score": 1411.2455545774635,
+   "best_score": 1411.2910484830609,
    "benchmarks": [
     "lmarena-text"
    ],
@@ -718,7 +705,7 @@
    "source": "lmarena",
    "name": "Hy3 preview",
    "count": 1,
-   "best_score": 1409.168309424559,
+   "best_score": 1408.9079140880788,
    "benchmarks": [
     "lmarena-text"
    ],
@@ -728,17 +715,17 @@
    "source": "lmarena",
    "name": "Qwen3-235B-A22B (Non-Thinking)",
    "count": 1,
-   "best_score": 1402.0152812949764,
+   "best_score": 1402.0378019415298,
    "benchmarks": [
     "lmarena-text"
    ],
    "suggestions": [
     {
-     "model_id": "qwen3-235b-a22b",
+     "model_id": "qwen3-235b-a22b-instruct-jul-2025",
      "similarity": 1.0
     },
     {
-     "model_id": "qwen3-235b-a22b-instruct-jul-2025",
+     "model_id": "qwen3-235b-a22b",
      "similarity": 1.0
     },
     {
@@ -751,7 +738,7 @@
    "source": "lmarena",
    "name": "LongCat-Flash-Chat",
    "count": 1,
-   "best_score": 1400.46589048816,
+   "best_score": 1400.484292676228,
    "benchmarks": [
     "lmarena-text"
    ],
@@ -761,7 +748,7 @@
    "source": "lmarena",
    "name": "Qwen3-Next-80B-A3B-Instruct",
    "count": 1,
-   "best_score": 1398.667912096525,
+   "best_score": 1398.7536045975642,
    "benchmarks": [
     "lmarena-text"
    ],
@@ -780,17 +767,17 @@
    "source": "lmarena",
    "name": "DeepSeek-R1",
    "count": 1,
-   "best_score": 1398.0450610815185,
+   "best_score": 1398.1209110884229,
    "benchmarks": [
     "lmarena-text"
    ],
    "suggestions": [
     {
-     "model_id": "deepseek-r1",
+     "model_id": "deepseek-r1-may-2025",
      "similarity": 1.0
     },
     {
-     "model_id": "deepseek-r1-may-2025",
+     "model_id": "deepseek-r1",
      "similarity": 1.0
     },
     {
@@ -803,17 +790,17 @@
    "source": "lmarena",
    "name": "DeepSeek-V3 (0324)",
    "count": 1,
-   "best_score": 1395.1118242650743,
+   "best_score": 1395.0558305840036,
    "benchmarks": [
     "lmarena-text"
    ],
    "suggestions": [
     {
-     "model_id": "deepseek-v3-mar-2025",
+     "model_id": "deepseek-v3",
      "similarity": 1.0
     },
     {
-     "model_id": "deepseek-v3",
+     "model_id": "deepseek-v3-mar-2025",
      "similarity": 1.0
     },
     {
@@ -824,9 +811,19 @@
   },
   {
    "source": "lmarena",
+   "name": "Hunyuan Vision 1.5 Thinking",
+   "count": 1,
+   "best_score": 1394.672718596065,
+   "benchmarks": [
+    "lmarena-text"
+   ],
+   "suggestions": []
+  },
+  {
+   "source": "lmarena",
    "name": "Qwen3-VL-235B-A22B-Thinking",
    "count": 1,
-   "best_score": 1394.6852667467083,
+   "best_score": 1394.4181291897405,
    "benchmarks": [
     "lmarena-text"
    ],
@@ -836,30 +833,20 @@
      "similarity": 0.8
     },
     {
-     "model_id": "qwen3-235b-a22b",
+     "model_id": "qwen3-235b-a22b-instruct-jul-2025",
      "similarity": 0.6
     },
     {
-     "model_id": "qwen3-235b-a22b-instruct-jul-2025",
+     "model_id": "qwen3-235b-a22b",
      "similarity": 0.6
     }
    ]
   },
   {
    "source": "lmarena",
-   "name": "Hunyuan Vision 1.5 Thinking",
-   "count": 1,
-   "best_score": 1394.3971951173426,
-   "benchmarks": [
-    "lmarena-text"
-   ],
-   "suggestions": []
-  },
-  {
-   "source": "lmarena",
    "name": "amazon-nova-experimental-chat (12-10)",
    "count": 1,
-   "best_score": 1392.6547478652735,
+   "best_score": 1392.8393557429054,
    "benchmarks": [
     "lmarena-text"
    ],
@@ -880,9 +867,19 @@
   },
   {
    "source": "lmarena",
+   "name": "Hunyuan T1 (20250711)",
+   "count": 1,
+   "best_score": 1387.4817320304517,
+   "benchmarks": [
+    "lmarena-text"
+   ],
+   "suggestions": []
+  },
+  {
+   "source": "lmarena",
    "name": "Solar Pro 4",
    "count": 1,
-   "best_score": 1387.5935273445182,
+   "best_score": 1387.1928125926286,
    "benchmarks": [
     "lmarena-text"
    ],
@@ -895,19 +892,9 @@
   },
   {
    "source": "lmarena",
-   "name": "Hunyuan T1 (20250711)",
-   "count": 1,
-   "best_score": 1387.3242369336422,
-   "benchmarks": [
-    "lmarena-text"
-   ],
-   "suggestions": []
-  },
-  {
-   "source": "lmarena",
    "name": "MiniMax-M2.1 Preview",
    "count": 1,
-   "best_score": 1384.2757132051852,
+   "best_score": 1384.4792288277429,
    "benchmarks": [
     "lmarena-text"
    ],
@@ -926,7 +913,7 @@
    "source": "lmarena",
    "name": "Hunyuan TurboS (20250416)",
    "count": 1,
-   "best_score": 1382.9915477874238,
+   "best_score": 1383.0360833686095,
    "benchmarks": [
     "lmarena-text"
    ],
@@ -936,17 +923,17 @@
    "source": "lmarena",
    "name": "Qwen3-30B-A3B-Instruct (2507)",
    "count": 1,
-   "best_score": 1382.1805390284248,
+   "best_score": 1382.147323152285,
    "benchmarks": [
     "lmarena-text"
    ],
    "suggestions": [
     {
-     "model_id": "qwen3-30b-a3b",
+     "model_id": "qwen3-30b-a3b-instruct-jul-2025",
      "similarity": 1.0
     },
     {
-     "model_id": "qwen3-30b-a3b-instruct-jul-2025",
+     "model_id": "qwen3-30b-a3b",
      "similarity": 1.0
     },
     {
@@ -959,21 +946,21 @@
    "source": "lmarena",
    "name": "Gemini 2.5 Flash-Lite Preview (Non-Thinking, 09-2025)",
    "count": 1,
-   "best_score": 1379.4691516569214,
+   "best_score": 1379.3062813064748,
    "benchmarks": [
     "lmarena-text"
    ],
    "suggestions": [
     {
-     "model_id": "gemini-2-5-flash-lite-jun-2025",
-     "similarity": 1.0
-    },
-    {
      "model_id": "gemini-2-5-flash-lite-sep-2025",
      "similarity": 1.0
     },
     {
-     "model_id": "gemini-2-5-flash-sep-2025",
+     "model_id": "gemini-2-5-flash-lite-jun-2025",
+     "similarity": 1.0
+    },
+    {
+     "model_id": "gemini-2-5-flash-apr-2025",
      "similarity": 0.833
     }
    ]
@@ -982,7 +969,7 @@
    "source": "lmarena",
    "name": "Trinity Large Preview",
    "count": 1,
-   "best_score": 1378.9442855568527,
+   "best_score": 1378.9508618524287,
    "benchmarks": [
     "lmarena-text"
    ],
@@ -997,7 +984,7 @@
    "source": "lmarena",
    "name": "GLM-4.6V",
    "count": 1,
-   "best_score": 1378.185010510093,
+   "best_score": 1377.904978778249,
    "benchmarks": [
     "lmarena-text"
    ],
@@ -1020,21 +1007,21 @@
    "source": "lmarena",
    "name": "Gemini 2.5 Flash-Lite Preview (Thinking, 06-17)",
    "count": 1,
-   "best_score": 1374.911557860503,
+   "best_score": 1375.034265021627,
    "benchmarks": [
     "lmarena-text"
    ],
    "suggestions": [
     {
-     "model_id": "gemini-2-5-flash-lite-jun-2025",
-     "similarity": 1.0
-    },
-    {
      "model_id": "gemini-2-5-flash-lite-sep-2025",
      "similarity": 1.0
     },
     {
-     "model_id": "gemini-2-5-flash-sep-2025",
+     "model_id": "gemini-2-5-flash-lite-jun-2025",
+     "similarity": 1.0
+    },
+    {
+     "model_id": "gemini-2-5-flash-apr-2025",
      "similarity": 0.833
     }
    ]
@@ -1043,17 +1030,17 @@
    "source": "lmarena",
    "name": "Qwen3-235B-A22B",
    "count": 1,
-   "best_score": 1374.6857016444765,
+   "best_score": 1374.895380678517,
    "benchmarks": [
     "lmarena-text"
    ],
    "suggestions": [
     {
-     "model_id": "qwen3-235b-a22b",
+     "model_id": "qwen3-235b-a22b-instruct-jul-2025",
      "similarity": 1.0
     },
     {
-     "model_id": "qwen3-235b-a22b-instruct-jul-2025",
+     "model_id": "qwen3-235b-a22b",
      "similarity": 1.0
     },
     {
@@ -1066,17 +1053,17 @@
    "source": "lmarena",
    "name": "Claude 3.5 Sonnet (20241022)",
    "count": 1,
-   "best_score": 1374.3097946538423,
+   "best_score": 1374.3384617661025,
    "benchmarks": [
     "lmarena-text"
    ],
    "suggestions": [
     {
-     "model_id": "claude-3-5-sonnet-october-2024",
+     "model_id": "claude-3-5-sonnet",
      "similarity": 1.0
     },
     {
-     "model_id": "claude-3-5-sonnet",
+     "model_id": "claude-3-5-sonnet-october-2024",
      "similarity": 1.0
     },
     {
@@ -1089,7 +1076,7 @@
    "source": "lmarena",
    "name": "Qwen3-Next-80B-A3B-Thinking",
    "count": 1,
-   "best_score": 1369.5797666025196,
+   "best_score": 1369.9179494459122,
    "benchmarks": [
     "lmarena-text"
    ],
@@ -1112,17 +1099,17 @@
    "source": "lmarena",
    "name": "GLM-4.7-Flash",
    "count": 1,
-   "best_score": 1364.6144166189638,
+   "best_score": 1364.8756133057166,
    "benchmarks": [
     "lmarena-text"
    ],
    "suggestions": [
     {
-     "model_id": "glm-4-7-flash",
+     "model_id": "glm-4-7-flash-none",
      "similarity": 1.0
     },
     {
-     "model_id": "glm-4-7-flash-none",
+     "model_id": "glm-4-7-flash",
      "similarity": 1.0
     },
     {
@@ -1135,7 +1122,7 @@
    "source": "lmarena",
    "name": "amazon-nova-experimental-chat (11-10)",
    "count": 1,
-   "best_score": 1363.4437032683566,
+   "best_score": 1363.4072978811541,
    "benchmarks": [
     "lmarena-text"
    ],
@@ -1158,7 +1145,7 @@
    "source": "lmarena",
    "name": "Gemini 2.0 Flash (001)",
    "count": 1,
-   "best_score": 1360.0974047998247,
+   "best_score": 1360.1799412163195,
    "benchmarks": [
     "lmarena-text"
    ],
@@ -1181,7 +1168,7 @@
    "source": "lmarena",
    "name": "NVIDIA-Nemotron-3-Super-120B-A12B",
    "count": 1,
-   "best_score": 1359.8425555604085,
+   "best_score": 1359.9040519156667,
    "benchmarks": [
     "lmarena-text"
    ],
@@ -1196,17 +1183,17 @@
    "source": "lmarena",
    "name": "DeepSeek-V3",
    "count": 1,
-   "best_score": 1358.386140678964,
+   "best_score": 1358.4680940840703,
    "benchmarks": [
     "lmarena-text"
    ],
    "suggestions": [
     {
-     "model_id": "deepseek-v3-mar-2025",
+     "model_id": "deepseek-v3",
      "similarity": 1.0
     },
     {
-     "model_id": "deepseek-v3",
+     "model_id": "deepseek-v3-mar-2025",
      "similarity": 1.0
     },
     {
@@ -1219,7 +1206,7 @@
    "source": "lmarena",
    "name": "INTELLECT-3",
    "count": 1,
-   "best_score": 1356.164161047393,
+   "best_score": 1356.0583881175703,
    "benchmarks": [
     "lmarena-text"
    ],
@@ -1229,7 +1216,7 @@
    "source": "lmarena",
    "name": "GLM-4.5V",
    "count": 1,
-   "best_score": 1352.0542889535855,
+   "best_score": 1351.866882023467,
    "benchmarks": [
     "lmarena-text"
    ],
@@ -1250,19 +1237,9 @@
   },
   {
    "source": "lmarena",
-   "name": "NVIDIA-Nemotron-3.5-Lightning-30B-A3B (NVFP4)",
-   "count": 1,
-   "best_score": 1351.7181626819906,
-   "benchmarks": [
-    "lmarena-text"
-   ],
-   "suggestions": []
-  },
-  {
-   "source": "lmarena",
    "name": "Gemini 1.5 Pro (002)",
    "count": 1,
-   "best_score": 1351.366758739864,
+   "best_score": 1351.4783171717318,
    "benchmarks": [
     "lmarena-text"
    ],
@@ -1283,9 +1260,29 @@
   },
   {
    "source": "lmarena",
+   "name": "NVIDIA-Nemotron-3.5-Lightning-30B-A3B (NVFP4)",
+   "count": 1,
+   "best_score": 1351.1715529264497,
+   "benchmarks": [
+    "lmarena-text"
+   ],
+   "suggestions": []
+  },
+  {
+   "source": "lmarena",
+   "name": "Hunyuan TurboS (20250226)",
+   "count": 1,
+   "best_score": 1348.8824158702087,
+   "benchmarks": [
+    "lmarena-text"
+   ],
+   "suggestions": []
+  },
+  {
+   "source": "lmarena",
    "name": "Step-3",
    "count": 1,
-   "best_score": 1348.8489938150708,
+   "best_score": 1348.8093001571526,
    "benchmarks": [
     "lmarena-text"
    ],
@@ -1302,19 +1299,9 @@
   },
   {
    "source": "lmarena",
-   "name": "Hunyuan TurboS (20250226)",
-   "count": 1,
-   "best_score": 1348.7988922224783,
-   "benchmarks": [
-    "lmarena-text"
-   ],
-   "suggestions": []
-  },
-  {
-   "source": "lmarena",
    "name": "amazon-nova-experimental-chat (10-20)",
    "count": 1,
-   "best_score": 1348.045986151723,
+   "best_score": 1348.1011197828236,
    "benchmarks": [
     "lmarena-text"
    ],
@@ -1337,7 +1324,7 @@
    "source": "lmarena",
    "name": "Llama 3.1 Nemotron Ultra 253B v1",
    "count": 1,
-   "best_score": 1347.5128893583153,
+   "best_score": 1347.5925168984274,
    "benchmarks": [
     "lmarena-text"
    ],
@@ -1352,7 +1339,7 @@
    "source": "lmarena",
    "name": "amazon-nova-experimental-chat (10-09)",
    "count": 1,
-   "best_score": 1346.1872299227211,
+   "best_score": 1346.3175929168708,
    "benchmarks": [
     "lmarena-text"
    ],
@@ -1375,21 +1362,21 @@
    "source": "lmarena",
    "name": "GPT-4o (2024-05-13)",
    "count": 1,
-   "best_score": 1346.123046791653,
+   "best_score": 1346.2014326849358,
    "benchmarks": [
     "lmarena-text"
    ],
    "suggestions": [
     {
-     "model_id": "gpt-4o-mar-2025",
+     "model_id": "gpt-4o-aug-2024",
+     "similarity": 1.0
+    },
+    {
+     "model_id": "gpt-4o-may-2024",
      "similarity": 1.0
     },
     {
      "model_id": "gpt-4o-nov-2024",
-     "similarity": 1.0
-    },
-    {
-     "model_id": "gpt-4o-jan-2025",
      "similarity": 1.0
     }
    ]
@@ -1398,7 +1385,7 @@
    "source": "lmarena",
    "name": "Qwen-Plus (0125)",
    "count": 1,
-   "best_score": 1345.8351864110227,
+   "best_score": 1345.9072208925702,
    "benchmarks": [
     "lmarena-text"
    ],
@@ -1421,17 +1408,17 @@
    "source": "lmarena",
    "name": "Claude 3.5 Sonnet (20240620)",
    "count": 1,
-   "best_score": 1343.31697696174,
+   "best_score": 1343.3729353420943,
    "benchmarks": [
     "lmarena-text"
    ],
    "suggestions": [
     {
-     "model_id": "claude-3-5-sonnet-october-2024",
+     "model_id": "claude-3-5-sonnet",
      "similarity": 1.0
     },
     {
-     "model_id": "claude-3-5-sonnet",
+     "model_id": "claude-3-5-sonnet-october-2024",
      "similarity": 1.0
     },
     {
@@ -1442,9 +1429,19 @@
   },
   {
    "source": "lmarena",
+   "name": "Llama 3.3 Nemotron Super 49B v1.5",
+   "count": 1,
+   "best_score": 1343.3176831734304,
+   "benchmarks": [
+    "lmarena-text"
+   ],
+   "suggestions": []
+  },
+  {
+   "source": "lmarena",
    "name": "Ling-flash-2.0",
    "count": 1,
-   "best_score": 1343.1494111995062,
+   "best_score": 1343.1395195198584,
    "benchmarks": [
     "lmarena-text"
    ],
@@ -1465,19 +1462,9 @@
   },
   {
    "source": "lmarena",
-   "name": "Llama 3.3 Nemotron Super 49B v1.5",
-   "count": 1,
-   "best_score": 1343.0675057898493,
-   "benchmarks": [
-    "lmarena-text"
-   ],
-   "suggestions": []
-  },
-  {
-   "source": "lmarena",
    "name": "GLM-4-Plus (0111)",
    "count": 1,
-   "best_score": 1342.7762702148457,
+   "best_score": 1342.8868947764252,
    "benchmarks": [
     "lmarena-text"
    ],
@@ -1500,7 +1487,7 @@
    "source": "lmarena",
    "name": "Hunyuan Turbo (0110)",
    "count": 1,
-   "best_score": 1340.6252684989038,
+   "best_score": 1340.7084692102103,
    "benchmarks": [
     "lmarena-text"
    ],
@@ -1510,7 +1497,7 @@
    "source": "lmarena",
    "name": "Granite 4.2 30B",
    "count": 1,
-   "best_score": 1339.4032156907247,
+   "best_score": 1339.335539718056,
    "benchmarks": [
     "lmarena-text"
    ],
@@ -1525,7 +1512,7 @@
    "source": "lmarena",
    "name": "Gemini Advanced (0514)",
    "count": 1,
-   "best_score": 1336.0211286864592,
+   "best_score": 1336.1124179629594,
    "benchmarks": [
     "lmarena-text"
    ],
@@ -1540,17 +1527,17 @@
    "source": "lmarena",
    "name": "Grok 2 (2024-08-13)",
    "count": 1,
-   "best_score": 1335.6562254275218,
+   "best_score": 1335.7363602150915,
    "benchmarks": [
     "lmarena-text"
    ],
    "suggestions": [
     {
-     "model_id": "grok-2-dec-2024",
+     "model_id": "grok-2-aug-2024",
      "similarity": 1.0
     },
     {
-     "model_id": "grok-2-aug-2024",
+     "model_id": "grok-2-dec-2024",
      "similarity": 1.0
     },
     {
@@ -1563,21 +1550,21 @@
    "source": "lmarena",
    "name": "GPT-4o (2024-08-06)",
    "count": 1,
-   "best_score": 1335.6007142788917,
+   "best_score": 1335.6827949764609,
    "benchmarks": [
     "lmarena-text"
    ],
    "suggestions": [
     {
-     "model_id": "gpt-4o-mar-2025",
+     "model_id": "gpt-4o-aug-2024",
+     "similarity": 1.0
+    },
+    {
+     "model_id": "gpt-4o-may-2024",
      "similarity": 1.0
     },
     {
      "model_id": "gpt-4o-nov-2024",
-     "similarity": 1.0
-    },
-    {
-     "model_id": "gpt-4o-jan-2025",
      "similarity": 1.0
     }
    ]
@@ -1586,7 +1573,7 @@
    "source": "lmarena",
    "name": "Amazon Nova 2 Lite",
    "count": 1,
-   "best_score": 1334.691091575632,
+   "best_score": 1334.9688197660466,
    "benchmarks": [
     "lmarena-text"
    ],
@@ -1601,7 +1588,7 @@
    "source": "lmarena",
    "name": "Step-2 16K Exp (202412)",
    "count": 1,
-   "best_score": 1333.4529654009393,
+   "best_score": 1333.535573370093,
    "benchmarks": [
     "lmarena-text"
    ],
@@ -1611,7 +1598,7 @@
    "source": "lmarena",
    "name": "Olmo 3.1 32B Instruct",
    "count": 1,
-   "best_score": 1329.2695806348543,
+   "best_score": 1329.4155834805804,
    "benchmarks": [
     "lmarena-text"
    ],
@@ -1621,7 +1608,7 @@
    "source": "lmarena",
    "name": "Llama 3.3 Nemotron Super 49B v1",
    "count": 1,
-   "best_score": 1327.6886901186667,
+   "best_score": 1327.7627693118875,
    "benchmarks": [
     "lmarena-text"
    ],
@@ -1634,19 +1621,29 @@
   },
   {
    "source": "lmarena",
+   "name": "Hunyuan Large (2025-02-10)",
+   "count": 1,
+   "best_score": 1326.3723067362828,
+   "benchmarks": [
+    "lmarena-text"
+   ],
+   "suggestions": []
+  },
+  {
+   "source": "lmarena",
    "name": "Qwen3-30B-A3B",
    "count": 1,
-   "best_score": 1326.4049841350065,
+   "best_score": 1326.3673886356346,
    "benchmarks": [
     "lmarena-text"
    ],
    "suggestions": [
     {
-     "model_id": "qwen3-30b-a3b",
+     "model_id": "qwen3-30b-a3b-instruct-jul-2025",
      "similarity": 1.0
     },
     {
-     "model_id": "qwen3-30b-a3b-instruct-jul-2025",
+     "model_id": "qwen3-30b-a3b",
      "similarity": 1.0
     },
     {
@@ -1657,19 +1654,9 @@
   },
   {
    "source": "lmarena",
-   "name": "Hunyuan Large (2025-02-10)",
-   "count": 1,
-   "best_score": 1326.2956295645804,
-   "benchmarks": [
-    "lmarena-text"
-   ],
-   "suggestions": []
-  },
-  {
-   "source": "lmarena",
    "name": "GPT-4 Turbo (2024-04-09)",
    "count": 1,
-   "best_score": 1324.5222169514798,
+   "best_score": 1324.6106327088485,
    "benchmarks": [
     "lmarena-text"
    ],
@@ -1692,7 +1679,7 @@
    "source": "lmarena",
    "name": "Gemini 1.5 Pro (001)",
    "count": 1,
-   "best_score": 1324.0901059226758,
+   "best_score": 1324.177189061507,
    "benchmarks": [
     "lmarena-text"
    ],
@@ -1715,17 +1702,17 @@
    "source": "lmarena",
    "name": "DeepSeek-V2.5 (1210)",
    "count": 1,
-   "best_score": 1323.3388469154615,
+   "best_score": 1323.41587789681,
    "benchmarks": [
     "lmarena-text"
    ],
    "suggestions": [
     {
-     "model_id": "deepseek-v2-5-sep-2024",
+     "model_id": "deepseek-v2-5-dec-2024",
      "similarity": 1.0
     },
     {
-     "model_id": "deepseek-v2-5-dec-2024",
+     "model_id": "deepseek-v2-5-sep-2024",
      "similarity": 1.0
     },
     {
@@ -1738,7 +1725,7 @@
    "source": "lmarena",
    "name": "Ring-flash-2.0",
    "count": 1,
-   "best_score": 1322.3603929808419,
+   "best_score": 1322.2193237042488,
    "benchmarks": [
     "lmarena-text"
    ],
@@ -1761,7 +1748,7 @@
    "source": "lmarena",
    "name": "Molmo 2 8B",
    "count": 1,
-   "best_score": 1320.7319164574099,
+   "best_score": 1320.9840539136299,
    "benchmarks": [
     "lmarena-text"
    ],
@@ -1771,7 +1758,7 @@
    "source": "lmarena",
    "name": "Step-1o Turbo (202506)",
    "count": 1,
-   "best_score": 1319.6851868535114,
+   "best_score": 1319.6978527516821,
    "benchmarks": [
     "lmarena-text"
    ],
@@ -1781,7 +1768,7 @@
    "source": "lmarena",
    "name": "GLM-4-Plus",
    "count": 1,
-   "best_score": 1319.3365125168561,
+   "best_score": 1319.4112374535675,
    "benchmarks": [
     "lmarena-text"
    ],
@@ -1804,7 +1791,7 @@
    "source": "lmarena",
    "name": "Gemma 3n E4B IT",
    "count": 1,
-   "best_score": 1317.6255596875592,
+   "best_score": 1317.6651691294878,
    "benchmarks": [
     "lmarena-text"
    ],
@@ -1814,7 +1801,7 @@
    "source": "lmarena",
    "name": "Qwen2.5-Plus (1127)",
    "count": 1,
-   "best_score": 1314.5609457655833,
+   "best_score": 1314.6394359648707,
    "benchmarks": [
     "lmarena-text"
    ],
@@ -1837,7 +1824,7 @@
    "source": "lmarena",
    "name": "Mistral Large 2 (2407)",
    "count": 1,
-   "best_score": 1314.4405802144584,
+   "best_score": 1314.5208501379602,
    "benchmarks": [
     "lmarena-text"
    ],
@@ -1860,7 +1847,7 @@
    "source": "lmarena",
    "name": "Athene V2 Chat",
    "count": 1,
-   "best_score": 1314.0951920221569,
+   "best_score": 1314.1744291807543,
    "benchmarks": [
     "lmarena-text"
    ],
@@ -1870,7 +1857,7 @@
    "source": "lmarena",
    "name": "NVIDIA-Nemotron-3-Nano-30B-A3B (BF16)",
    "count": 1,
-   "best_score": 1313.7697026374667,
+   "best_score": 1313.6956666890878,
    "benchmarks": [
     "lmarena-text"
    ],
@@ -1880,7 +1867,7 @@
    "source": "lmarena",
    "name": "Hunyuan Standard (2025-02-10)",
    "count": 1,
-   "best_score": 1311.2391973930555,
+   "best_score": 1311.3162433516973,
    "benchmarks": [
     "lmarena-text"
    ],
@@ -1890,7 +1877,7 @@
    "source": "lmarena",
    "name": "Gemini 1.5 Flash (002)",
    "count": 1,
-   "best_score": 1309.3460296053695,
+   "best_score": 1309.469436004422,
    "benchmarks": [
     "lmarena-text"
    ],
@@ -1913,17 +1900,17 @@
    "source": "lmarena",
    "name": "DeepSeek-V2.5",
    "count": 1,
-   "best_score": 1307.1536760848053,
+   "best_score": 1307.2303716378972,
    "benchmarks": [
     "lmarena-text"
    ],
    "suggestions": [
     {
-     "model_id": "deepseek-v2-5-sep-2024",
+     "model_id": "deepseek-v2-5-dec-2024",
      "similarity": 1.0
     },
     {
-     "model_id": "deepseek-v2-5-dec-2024",
+     "model_id": "deepseek-v2-5-sep-2024",
      "similarity": 1.0
     },
     {
@@ -1936,7 +1923,7 @@
    "source": "lmarena",
    "name": "Athene 70B (0725)",
    "count": 1,
-   "best_score": 1306.681303135449,
+   "best_score": 1306.782727605152,
    "benchmarks": [
     "lmarena-text"
    ],
@@ -1946,7 +1933,7 @@
    "source": "lmarena",
    "name": "Olmo 3 32B Think",
    "count": 1,
-   "best_score": 1305.852576738861,
+   "best_score": 1305.808861076274,
    "benchmarks": [
     "lmarena-text"
    ],
@@ -1956,7 +1943,7 @@
    "source": "lmarena",
    "name": "Mercury",
    "count": 1,
-   "best_score": 1305.524809057334,
+   "best_score": 1305.7890726119745,
    "benchmarks": [
     "lmarena-text"
    ],
@@ -1971,7 +1958,7 @@
    "source": "lmarena",
    "name": "Magistral Medium (2506)",
    "count": 1,
-   "best_score": 1304.8902843654218,
+   "best_score": 1305.120348400941,
    "benchmarks": [
     "lmarena-text"
    ],
@@ -1990,7 +1977,7 @@
    "source": "lmarena",
    "name": "Granite 4.1 8B",
    "count": 1,
-   "best_score": 1304.649784508829,
+   "best_score": 1304.270480364004,
    "benchmarks": [
     "lmarena-text"
    ],
@@ -2005,7 +1992,7 @@
    "source": "lmarena",
    "name": "Mistral Small 3.1 24B Instruct (2503)",
    "count": 1,
-   "best_score": 1302.6317271923822,
+   "best_score": 1302.593233270887,
    "benchmarks": [
     "lmarena-text"
    ],
@@ -2028,7 +2015,7 @@
    "source": "lmarena",
    "name": "Hunyuan Large Vision",
    "count": 1,
-   "best_score": 1293.8778717297141,
+   "best_score": 1293.988732521666,
    "benchmarks": [
     "lmarena-text"
    ],
@@ -2038,7 +2025,7 @@
    "source": "lmarena",
    "name": "Amazon Nova Pro 1.0",
    "count": 1,
-   "best_score": 1290.058930194112,
+   "best_score": 1290.1317639090928,
    "benchmarks": [
     "lmarena-text"
    ],
@@ -2055,9 +2042,19 @@
   },
   {
    "source": "lmarena",
+   "name": "Granite 4.2 3B",
+   "count": 1,
+   "best_score": 1289.5536999220749,
+   "benchmarks": [
+    "lmarena-text"
+   ],
+   "suggestions": []
+  },
+  {
+   "source": "lmarena",
    "name": "Jamba 1.5 Large",
    "count": 1,
-   "best_score": 1289.4611277775152,
+   "best_score": 1289.5340454475427,
    "benchmarks": [
     "lmarena-text"
    ],
@@ -2067,17 +2064,7 @@
    "source": "lmarena",
    "name": "Granite 4.2 8B",
    "count": 1,
-   "best_score": 1289.3610887443624,
-   "benchmarks": [
-    "lmarena-text"
-   ],
-   "suggestions": []
-  },
-  {
-   "source": "lmarena",
-   "name": "Granite 4.2 3B",
-   "count": 1,
-   "best_score": 1289.1388634511313,
+   "best_score": 1289.4386262804455,
    "benchmarks": [
     "lmarena-text"
    ],
@@ -2087,7 +2074,7 @@
    "source": "lmarena",
    "name": "Reka Core (20240904)",
    "count": 1,
-   "best_score": 1288.0732541295265,
+   "best_score": 1288.1629570712646,
    "benchmarks": [
     "lmarena-text"
    ],
@@ -2097,7 +2084,7 @@
    "source": "lmarena",
    "name": "GPT-4 (0314)",
    "count": 1,
-   "best_score": 1287.9509446332027,
+   "best_score": 1288.0324902142524,
    "benchmarks": [
     "lmarena-text"
    ],
@@ -2120,7 +2107,7 @@
    "source": "lmarena",
    "name": "Granite-4.0-H-Small",
    "count": 1,
-   "best_score": 1287.3048198619583,
+   "best_score": 1287.5738261477436,
    "benchmarks": [
     "lmarena-text"
    ],
@@ -2143,7 +2130,7 @@
    "source": "lmarena",
    "name": "Llama 3.1 Nemotron 51B Instruct",
    "count": 1,
-   "best_score": 1286.7232953648445,
+   "best_score": 1286.8193805806318,
    "benchmarks": [
     "lmarena-text"
    ],
@@ -2166,7 +2153,7 @@
    "source": "lmarena",
    "name": "Gemini 1.5 Flash (001)",
    "count": 1,
-   "best_score": 1286.5693615928963,
+   "best_score": 1286.6571617597256,
    "benchmarks": [
     "lmarena-text"
    ],
@@ -2189,7 +2176,7 @@
    "source": "lmarena",
    "name": "Llama 3.1 Tulu 3 70B",
    "count": 1,
-   "best_score": 1286.1507910421005,
+   "best_score": 1286.2556239566047,
    "benchmarks": [
     "lmarena-text"
    ],
@@ -2212,7 +2199,7 @@
    "source": "lmarena",
    "name": "Olmo 3.1 32B Think",
    "count": 1,
-   "best_score": 1285.8676225741915,
+   "best_score": 1285.7299378766954,
    "benchmarks": [
     "lmarena-text"
    ],
@@ -2222,7 +2209,7 @@
    "source": "lmarena",
    "name": "Gemma 2 9B IT SimPO",
    "count": 1,
-   "best_score": 1280.4265017746977,
+   "best_score": 1280.5248970091593,
    "benchmarks": [
     "lmarena-text"
    ],
@@ -2237,7 +2224,7 @@
    "source": "lmarena",
    "name": "GPT-4 (0613)",
    "count": 1,
-   "best_score": 1276.3412595941154,
+   "best_score": 1276.426219051184,
    "benchmarks": [
     "lmarena-text"
    ],
@@ -2260,7 +2247,7 @@
    "source": "lmarena",
    "name": "Mistral Small 24B Instruct (2501)",
    "count": 1,
-   "best_score": 1274.3705282717435,
+   "best_score": 1274.4498901621116,
    "benchmarks": [
     "lmarena-text"
    ],
@@ -2283,7 +2270,7 @@
    "source": "lmarena",
    "name": "GLM-4 (0520)",
    "count": 1,
-   "best_score": 1273.486762963597,
+   "best_score": 1273.578952824841,
    "benchmarks": [
     "lmarena-text"
    ],
@@ -2306,7 +2293,7 @@
    "source": "lmarena",
    "name": "Reka Flash (20240904)",
    "count": 1,
-   "best_score": 1272.5104145900027,
+   "best_score": 1272.6079290380553,
    "benchmarks": [
     "lmarena-text"
    ],
@@ -2321,7 +2308,7 @@
    "source": "lmarena",
    "name": "Aya Expanse 32B",
    "count": 1,
-   "best_score": 1267.3148282081456,
+   "best_score": 1267.4124250687728,
    "benchmarks": [
     "lmarena-text"
    ],
@@ -2331,7 +2318,7 @@
    "source": "lmarena",
    "name": "Amazon Nova Lite 1.0",
    "count": 1,
-   "best_score": 1260.4285875336127,
+   "best_score": 1260.5128121967925,
    "benchmarks": [
     "lmarena-text"
    ],
@@ -2346,7 +2333,7 @@
    "source": "lmarena",
    "name": "OLMo 2 32B Instruct (0325)",
    "count": 1,
-   "best_score": 1251.6909537802203,
+   "best_score": 1251.7946763902364,
    "benchmarks": [
     "lmarena-text"
    ],
@@ -2356,7 +2343,7 @@
    "source": "lmarena",
    "name": "Amazon Nova Micro 1.0",
    "count": 1,
-   "best_score": 1240.7123873964088,
+   "best_score": 1240.8004562729604,
    "benchmarks": [
     "lmarena-text"
    ],
@@ -2371,7 +2358,7 @@
    "source": "lmarena",
    "name": "Jamba 1.5 Mini",
    "count": 1,
-   "best_score": 1239.807258973754,
+   "best_score": 1239.8847036485427,
    "benchmarks": [
     "lmarena-text"
    ],
@@ -2386,7 +2373,7 @@
    "source": "lmarena",
    "name": "Gemini Pro (Dev API)",
    "count": 1,
-   "best_score": 1236.9338570613363,
+   "best_score": 1237.0106864807979,
    "benchmarks": [
     "lmarena-text"
    ],
@@ -2409,7 +2396,7 @@
    "source": "lmarena",
    "name": "Reka Flash 21B (Online, 20240226)",
    "count": 1,
-   "best_score": 1233.676701116323,
+   "best_score": 1233.7623014408969,
    "benchmarks": [
     "lmarena-text"
    ],
@@ -2424,7 +2411,7 @@
    "source": "lmarena",
    "name": "Hunyuan Standard 256K",
    "count": 1,
-   "best_score": 1233.1522529376905,
+   "best_score": 1233.2257043360676,
    "benchmarks": [
     "lmarena-text"
    ],
@@ -2434,7 +2421,7 @@
    "source": "lmarena",
    "name": "Reka Flash 21B (20240226)",
    "count": 1,
-   "best_score": 1226.9329143507762,
+   "best_score": 1227.017944092188,
    "benchmarks": [
     "lmarena-text"
    ],
@@ -2449,13 +2436,13 @@
    "source": "lmarena",
    "name": "GPT-3.5 Turbo (0125)",
    "count": 1,
-   "best_score": 1225.6980241927733,
+   "best_score": 1225.7771491087913,
    "benchmarks": [
     "lmarena-text"
    ],
    "suggestions": [
     {
-     "model_id": "gpt-3-5-turbo-instruct",
+     "model_id": "gpt-3-5-turbo-nov-2023",
      "similarity": 1.0
     },
     {
@@ -2463,7 +2450,7 @@
      "similarity": 1.0
     },
     {
-     "model_id": "gpt-3-5-turbo-mar-2023",
+     "model_id": "gpt-3-5-turbo-instruct",
      "similarity": 1.0
     }
    ]
@@ -2472,7 +2459,7 @@
    "source": "lmarena",
    "name": "Gemini Pro",
    "count": 1,
-   "best_score": 1223.7199696867497,
+   "best_score": 1223.7926151063211,
    "benchmarks": [
     "lmarena-text"
    ],
@@ -2495,7 +2482,7 @@
    "source": "lmarena",
    "name": "Aya Expanse 8B",
    "count": 1,
-   "best_score": 1223.117028143662,
+   "best_score": 1223.2124611683757,
    "benchmarks": [
     "lmarena-text"
    ],
@@ -2505,7 +2492,7 @@
    "source": "lmarena",
    "name": "Llama 3.1 Tulu 3 8B",
    "count": 1,
-   "best_score": 1220.533190633819,
+   "best_score": 1220.6392064341985,
    "benchmarks": [
     "lmarena-text"
    ],
@@ -2528,7 +2515,7 @@
    "source": "lmarena",
    "name": "Zephyr ORPO 141B A35B v0.1",
    "count": 1,
-   "best_score": 1213.1454418214748,
+   "best_score": 1213.2342519349536,
    "benchmarks": [
     "lmarena-text"
    ],
@@ -2538,7 +2525,7 @@
    "source": "lmarena",
    "name": "Granite 3.1 8B Instruct",
    "count": 1,
-   "best_score": 1208.6339347614971,
+   "best_score": 1208.7285927826947,
    "benchmarks": [
     "lmarena-text"
    ],
@@ -2553,13 +2540,13 @@
    "source": "lmarena",
    "name": "GPT-3.5 Turbo (1106)",
    "count": 1,
-   "best_score": 1204.3512197802606,
+   "best_score": 1204.4301020330777,
    "benchmarks": [
     "lmarena-text"
    ],
    "suggestions": [
     {
-     "model_id": "gpt-3-5-turbo-instruct",
+     "model_id": "gpt-3-5-turbo-nov-2023",
      "similarity": 1.0
     },
     {
@@ -2567,7 +2554,7 @@
      "similarity": 1.0
     },
     {
-     "model_id": "gpt-3-5-turbo-mar-2023",
+     "model_id": "gpt-3-5-turbo-instruct",
      "similarity": 1.0
     }
    ]
@@ -2576,7 +2563,7 @@
    "source": "lmarena",
    "name": "Gemma 2 2B IT",
    "count": 1,
-   "best_score": 1200.1278409052472,
+   "best_score": 1200.2133686455982,
    "benchmarks": [
     "lmarena-text"
    ],
@@ -2599,7 +2586,7 @@
    "source": "lmarena",
    "name": "DBRX Instruct Preview",
    "count": 1,
-   "best_score": 1195.6495926314606,
+   "best_score": 1195.7428923355333,
    "benchmarks": [
     "lmarena-text"
    ],
@@ -2614,7 +2601,7 @@
    "source": "lmarena",
    "name": "InternLM2.5 20B Chat",
    "count": 1,
-   "best_score": 1190.8392107660613,
+   "best_score": 1190.9478473216952,
    "benchmarks": [
     "lmarena-text"
    ],
@@ -2624,7 +2611,7 @@
    "source": "lmarena",
    "name": "WizardLM 70B",
    "count": 1,
-   "best_score": 1184.8708669196512,
+   "best_score": 1184.9623954817357,
    "benchmarks": [
     "lmarena-text"
    ],
@@ -2634,7 +2621,7 @@
    "source": "lmarena",
    "name": "Granite 3.0 8B Instruct",
    "count": 1,
-   "best_score": 1183.25923966495,
+   "best_score": 1183.3390354283085,
    "benchmarks": [
     "lmarena-text"
    ],
@@ -2644,7 +2631,7 @@
    "source": "lmarena",
    "name": "OpenChat 3.5",
    "count": 1,
-   "best_score": 1183.1704889852604,
+   "best_score": 1183.254740683767,
    "benchmarks": [
     "lmarena-text"
    ],
@@ -2663,7 +2650,7 @@
    "source": "lmarena",
    "name": "OpenChat 3.5 (0106)",
    "count": 1,
-   "best_score": 1182.871438167421,
+   "best_score": 1182.95916623322,
    "benchmarks": [
     "lmarena-text"
    ],
@@ -2682,7 +2669,7 @@
    "source": "lmarena",
    "name": "Gemma 1.1 7B IT",
    "count": 1,
-   "best_score": 1182.6350858161136,
+   "best_score": 1182.7030559009747,
    "benchmarks": [
     "lmarena-text"
    ],
@@ -2701,7 +2688,7 @@
    "source": "lmarena",
    "name": "Snowflake Arctic Instruct",
    "count": 1,
-   "best_score": 1180.1777077689444,
+   "best_score": 1180.2655090054018,
    "benchmarks": [
     "lmarena-text"
    ],
@@ -2711,7 +2698,7 @@
    "source": "lmarena",
    "name": "Granite 3.1 2B Instruct",
    "count": 1,
-   "best_score": 1178.9821806178322,
+   "best_score": 1179.077325677396,
    "benchmarks": [
     "lmarena-text"
    ],
@@ -2721,7 +2708,7 @@
    "source": "lmarena",
    "name": "Tulu 2 DPO 70B",
    "count": 1,
-   "best_score": 1177.794355676569,
+   "best_score": 1177.8947799941002,
    "benchmarks": [
     "lmarena-text"
    ],
@@ -2731,7 +2718,7 @@
    "source": "lmarena",
    "name": "OpenHermes 2.5 Mistral 7B",
    "count": 1,
-   "best_score": 1176.0828771413562,
+   "best_score": 1176.166493074134,
    "benchmarks": [
     "lmarena-text"
    ],
@@ -2746,7 +2733,7 @@
    "source": "lmarena",
    "name": "Vicuna 33B",
    "count": 1,
-   "best_score": 1173.055387616423,
+   "best_score": 1173.1455046204276,
    "benchmarks": [
     "lmarena-text"
    ],
@@ -2756,7 +2743,7 @@
    "source": "lmarena",
    "name": "Starling LM 7B Beta",
    "count": 1,
-   "best_score": 1171.0888899026222,
+   "best_score": 1171.1776677288785,
    "benchmarks": [
     "lmarena-text"
    ],
@@ -2766,7 +2753,7 @@
    "source": "lmarena",
    "name": "Starling LM 7B Alpha",
    "count": 1,
-   "best_score": 1167.5345688937603,
+   "best_score": 1167.6271024935788,
    "benchmarks": [
     "lmarena-text"
    ],
@@ -2776,7 +2763,7 @@
    "source": "lmarena",
    "name": "Nous Hermes 2 Mixtral 8x7B DPO",
    "count": 1,
-   "best_score": 1164.51829650931,
+   "best_score": 1164.6140657338383,
    "benchmarks": [
     "lmarena-text"
    ],
@@ -2786,7 +2773,7 @@
    "source": "lmarena",
    "name": "Granite 3.0 2B Instruct",
    "count": 1,
-   "best_score": 1156.7771615308584,
+   "best_score": 1156.8625877745383,
    "benchmarks": [
     "lmarena-text"
    ],
@@ -2796,7 +2783,7 @@
    "source": "lmarena",
    "name": "Llama 2 70B SteerLM Chat",
    "count": 1,
-   "best_score": 1154.8370710194692,
+   "best_score": 1154.9504748334584,
    "benchmarks": [
     "lmarena-text"
    ],
@@ -2811,7 +2798,7 @@
    "source": "lmarena",
    "name": "SOLAR 10.7B Instruct v1.0",
    "count": 1,
-   "best_score": 1152.5561302121305,
+   "best_score": 1152.6530295819207,
    "benchmarks": [
     "lmarena-text"
    ],
@@ -2821,7 +2808,7 @@
    "source": "lmarena",
    "name": "Dolphin 2.2.1 Mistral 7B",
    "count": 1,
-   "best_score": 1152.4012327399578,
+   "best_score": 1152.4918384736475,
    "benchmarks": [
     "lmarena-text"
    ],
@@ -2840,7 +2827,7 @@
    "source": "lmarena",
    "name": "WizardLM 13B",
    "count": 1,
-   "best_score": 1149.6509580049833,
+   "best_score": 1149.7402461138447,
    "benchmarks": [
     "lmarena-text"
    ],
@@ -2850,7 +2837,7 @@
    "source": "lmarena",
    "name": "Vicuna 13B",
    "count": 1,
-   "best_score": 1141.6947364577914,
+   "best_score": 1141.783927782082,
    "benchmarks": [
     "lmarena-text"
    ],
@@ -2873,7 +2860,7 @@
    "source": "lmarena",
    "name": "PaLM 2",
    "count": 1,
-   "best_score": 1139.2937627330264,
+   "best_score": 1139.3692972644662,
    "benchmarks": [
     "lmarena-text"
    ],
@@ -2896,7 +2883,7 @@
    "source": "lmarena",
    "name": "Code Llama 34B Instruct",
    "count": 1,
-   "best_score": 1136.9859992732777,
+   "best_score": 1137.073070079022,
    "benchmarks": [
     "lmarena-text"
    ],
@@ -2911,7 +2898,7 @@
    "source": "lmarena",
    "name": "Zephyr 7B Beta",
    "count": 1,
-   "best_score": 1130.9363173226834,
+   "best_score": 1131.0349115331082,
    "benchmarks": [
     "lmarena-text"
    ],
@@ -2921,7 +2908,7 @@
    "source": "lmarena",
    "name": "Guanaco 33B",
    "count": 1,
-   "best_score": 1127.6231483683982,
+   "best_score": 1127.7211936911633,
    "benchmarks": [
     "lmarena-text"
    ],
@@ -2931,7 +2918,7 @@
    "source": "lmarena",
    "name": "Zephyr 7B Alpha",
    "count": 1,
-   "best_score": 1127.0640169715964,
+   "best_score": 1127.159661588687,
    "benchmarks": [
     "lmarena-text"
    ],
@@ -2941,7 +2928,7 @@
    "source": "lmarena",
    "name": "StripedHyena Nous 7B",
    "count": 1,
-   "best_score": 1121.7390627944105,
+   "best_score": 1121.827818898355,
    "benchmarks": [
     "lmarena-text"
    ],
@@ -2951,7 +2938,7 @@
    "source": "lmarena",
    "name": "Code Llama 70B Instruct",
    "count": 1,
-   "best_score": 1119.2808818206117,
+   "best_score": 1119.3774010981288,
    "benchmarks": [
     "lmarena-text"
    ],
@@ -2974,7 +2961,7 @@
    "source": "lmarena",
    "name": "Gemma 1.1 2B IT",
    "count": 1,
-   "best_score": 1116.7464698969586,
+   "best_score": 1116.812100699554,
    "benchmarks": [
     "lmarena-text"
    ],
@@ -2989,7 +2976,7 @@
    "source": "lmarena",
    "name": "Vicuna 7B",
    "count": 1,
-   "best_score": 1115.4359350579775,
+   "best_score": 1115.523452268272,
    "benchmarks": [
     "lmarena-text"
    ],
@@ -3004,7 +2991,7 @@
    "source": "lmarena",
    "name": "SmolLM2 1.7B Instruct",
    "count": 1,
-   "best_score": 1114.81980799412,
+   "best_score": 1114.9118688544308,
    "benchmarks": [
     "lmarena-text"
    ],
@@ -3019,7 +3006,7 @@
    "source": "lmarena",
    "name": "Mistral 7B Instruct",
    "count": 1,
-   "best_score": 1110.4874339912028,
+   "best_score": 1110.5755765438819,
    "benchmarks": [
     "lmarena-text"
    ],
@@ -3042,7 +3029,7 @@
    "source": "lmarena",
    "name": "Qwen1.5-4B-Chat",
    "count": 1,
-   "best_score": 1091.2634711789578,
+   "best_score": 1091.3515523914516,
    "benchmarks": [
     "lmarena-text"
    ],
@@ -3065,7 +3052,7 @@
    "source": "lmarena",
    "name": "OLMo 7B Instruct",
    "count": 1,
-   "best_score": 1073.7421905969109,
+   "best_score": 1073.8471478837764,
    "benchmarks": [
     "lmarena-text"
    ],
@@ -3075,7 +3062,7 @@
    "source": "lmarena",
    "name": "Koala 13B",
    "count": 1,
-   "best_score": 1071.0526106127631,
+   "best_score": 1071.1406715683859,
    "benchmarks": [
     "lmarena-text"
    ],
@@ -3085,7 +3072,7 @@
    "source": "lmarena",
    "name": "Alpaca 13B",
    "count": 1,
-   "best_score": 1070.3400688472252,
+   "best_score": 1070.4027888574205,
    "benchmarks": [
     "lmarena-text"
    ],
@@ -3095,7 +3082,7 @@
    "source": "lmarena",
    "name": "GPT4All 13B Snoozy",
    "count": 1,
-   "best_score": 1067.8238292238466,
+   "best_score": 1067.8984183818536,
    "benchmarks": [
     "lmarena-text"
    ],
@@ -3105,7 +3092,7 @@
    "source": "lmarena",
    "name": "ChatGLM3 6B",
    "count": 1,
-   "best_score": 1056.6938109623586,
+   "best_score": 1056.7868388983413,
    "benchmarks": [
     "lmarena-text"
    ],
@@ -3115,7 +3102,7 @@
    "source": "lmarena",
    "name": "RWKV-4 Raven 14B",
    "count": 1,
-   "best_score": 1042.4568223330207,
+   "best_score": 1042.537668791052,
    "benchmarks": [
     "lmarena-text"
    ],
@@ -3125,7 +3112,7 @@
    "source": "lmarena",
    "name": "OpenAssistant Pythia 12B",
    "count": 1,
-   "best_score": 1023.6445492407431,
+   "best_score": 1023.723496803265,
    "benchmarks": [
     "lmarena-text"
    ],
@@ -3135,7 +3122,7 @@
    "source": "lmarena",
    "name": "ChatGLM 6B",
    "count": 1,
-   "best_score": 995.9481594231573,
+   "best_score": 996.0406054891359,
    "benchmarks": [
     "lmarena-text"
    ],
@@ -3145,7 +3132,7 @@
    "source": "lmarena",
    "name": "FastChat-T5 3B",
    "count": 1,
-   "best_score": 992.6773712473018,
+   "best_score": 992.7505431685627,
    "benchmarks": [
     "lmarena-text"
    ],
@@ -3887,7 +3874,7 @@
      "similarity": 0.6
     },
     {
-     "model_id": "claude-3-5-sonnet-october-2024",
+     "model_id": "claude-3-5-sonnet",
      "similarity": 0.5
     }
    ]
@@ -3922,11 +3909,11 @@
    ],
    "suggestions": [
     {
-     "model_id": "claude-3-5-sonnet-october-2024",
+     "model_id": "claude-3-5-sonnet",
      "similarity": 0.667
     },
     {
-     "model_id": "claude-3-5-sonnet",
+     "model_id": "claude-3-5-sonnet-october-2024",
      "similarity": 0.667
     },
     {
@@ -3975,11 +3962,11 @@
    ],
    "suggestions": [
     {
-     "model_id": "qwen3-30b-a3b",
+     "model_id": "qwen3-30b-a3b-instruct-jul-2025",
      "similarity": 0.75
     },
     {
-     "model_id": "qwen3-30b-a3b-instruct-jul-2025",
+     "model_id": "qwen3-30b-a3b",
      "similarity": 0.75
     },
     {
@@ -4260,15 +4247,15 @@
    ],
    "suggestions": [
     {
-     "model_id": "gpt-4o-mar-2025",
+     "model_id": "gpt-4o-aug-2024",
+     "similarity": 1.0
+    },
+    {
+     "model_id": "gpt-4o-may-2024",
      "similarity": 1.0
     },
     {
      "model_id": "gpt-4o-nov-2024",
-     "similarity": 1.0
-    },
-    {
-     "model_id": "gpt-4o-jan-2025",
      "similarity": 1.0
     }
    ]
@@ -4310,7 +4297,7 @@
      "similarity": 0.6
     },
     {
-     "model_id": "claude-3-5-sonnet-october-2024",
+     "model_id": "claude-3-5-sonnet",
      "similarity": 0.5
     }
    ]
@@ -4498,15 +4485,15 @@
    ],
    "suggestions": [
     {
-     "model_id": "gpt-4o-mar-2025",
+     "model_id": "gpt-4o-aug-2024",
+     "similarity": 1.0
+    },
+    {
+     "model_id": "gpt-4o-may-2024",
      "similarity": 1.0
     },
     {
      "model_id": "gpt-4o-nov-2024",
-     "similarity": 1.0
-    },
-    {
-     "model_id": "gpt-4o-jan-2025",
      "similarity": 1.0
     }
    ]
@@ -4809,7 +4796,7 @@
      "similarity": 0.6
     },
     {
-     "model_id": "claude-3-5-sonnet-october-2024",
+     "model_id": "claude-3-5-sonnet",
      "similarity": 0.5
     }
    ]
@@ -5081,7 +5068,7 @@
      "similarity": 0.6
     },
     {
-     "model_id": "claude-3-5-sonnet-october-2024",
+     "model_id": "claude-3-5-sonnet",
      "similarity": 0.5
     }
    ]
@@ -5180,7 +5167,7 @@
    ],
    "suggestions": [
     {
-     "model_id": "gpt-3-5-turbo-instruct",
+     "model_id": "gpt-3-5-turbo-nov-2023",
      "similarity": 0.75
     },
     {
@@ -5188,7 +5175,7 @@
      "similarity": 0.75
     },
     {
-     "model_id": "gpt-3-5-turbo-mar-2023",
+     "model_id": "gpt-3-5-turbo-instruct",
      "similarity": 0.75
     }
    ]
@@ -5468,14 +5455,6 @@
    "candidates": [
     "deepseek-v3-2",
     "deepseek-v3-2-exp"
-   ]
-  },
-  {
-   "source": "lmarena",
-   "name": "DeepSeek-V4.1-Flash-20260910 (Max)",
-   "candidates": [
-    "deepseek-v4-1-flash",
-    "deepseek-v4-1-flash-1017"
    ]
   },
   {
