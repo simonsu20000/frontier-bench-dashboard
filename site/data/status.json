@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-29T12:48:10Z",
+ "generated_at": "2026-12-29T20:10:42Z",
  "sources": [
   {
    "id": "epoch",
@@ -7,9 +7,9 @@
    "url": "https://epoch.ai/benchmarks",
    "license": "CC BY 4.0",
    "status": "ok",
-   "fetched_at": "2026-12-29T12:48:07Z",
+   "fetched_at": "2026-12-29T20:10:40Z",
    "upstream_updated_at": "2026-12-29",
-   "records": 7324,
+   "records": 7502,
    "consecutive_failures": 0,
    "error": "",
    "stale": false,
@@ -22,7 +22,7 @@
    "url": "https://lmarena.ai/leaderboard/text",
    "license": "CC BY 4.0",
    "status": "ok",
-   "fetched_at": "2026-12-29T12:48:08Z",
+   "fetched_at": "2026-12-29T20:10:41Z",
    "upstream_updated_at": "2026-12-28",
    "records": 437,
    "consecutive_failures": 0,
@@ -37,7 +37,7 @@
    "url": "https://www.swebench.com/",
    "license": "CC BY-NC 4.0",
    "status": "ok",
-   "fetched_at": "2026-12-29T12:48:08Z",
+   "fetched_at": "2026-12-29T20:10:41Z",
    "upstream_updated_at": "2026-02-26",
    "records": 180,
    "consecutive_failures": 0,
@@ -52,7 +52,7 @@
    "url": "https://arcprize.org/leaderboard",
    "license": "ARC Prize Foundation (attribution)",
    "status": "ok",
-   "fetched_at": "2026-12-29T12:48:09Z",
+   "fetched_at": "2026-12-29T20:10:41Z",
    "upstream_updated_at": "2026-12-21",
    "records": 874,
    "consecutive_failures": 0,
@@ -70,7 +70,7 @@
    "fetched_at": "2026-10-18T18:42:34Z",
    "upstream_updated_at": "2026-06-25",
    "records": 70,
-   "consecutive_failures": 256,
+   "consecutive_failures": 257,
    "error": "HTTPError: 404 Client Error: Not Found for url: https://livebench.ai/table_2026_06_25.csv",
    "stale": true,
    "stale_after_days": 120,
@@ -82,7 +82,7 @@
    "url": "https://aider.chat/docs/leaderboards/",
    "license": "Apache-2.0 (aider repo)",
    "status": "ok",
-   "fetched_at": "2026-12-29T12:48:09Z",
+   "fetched_at": "2026-12-29T20:10:42Z",
    "upstream_updated_at": "2025-10-03",
    "records": 69,
    "consecutive_failures": 0,
@@ -93,26 +93,26 @@
   }
  ],
  "build": {
-  "records_in": 8954,
-  "kept": 7864,
+  "records_in": 9132,
+  "kept": 8042,
   "dropped": {
    "vendor_reported": 891,
    "superseded": 173,
    "unclassified": 26
   },
   "provenance_counts": {
+   "third_party": 1348,
    "vendor_reported": 891,
-   "third_party": 1174,
    "official_leaderboard": 4935,
-   "epoch_run": 1755,
+   "epoch_run": 1759,
    "unclassified": 26
   },
-  "unmatched_models": 334,
+  "unmatched_models": 333,
   "ambiguous_models": 49,
   "unknown_domains": 2
  },
  "http_log": [
-  "200 https://epoch.ai/data/benchmark_data.zip (2530792 bytes)",
+  "200 https://epoch.ai/data/benchmark_data.zip (2554503 bytes)",
   "200 https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/resolve/main/text_style_control/latest-00000-of-00001.parquet (656229 bytes)",
   "304 https://raw.githubusercontent.com/swe-bench/swe-bench.github.io/master/data/leaderboards.json",
   "200 https://arcprize.org/media/data/leaderboard/v1.json (189721 bytes)",
