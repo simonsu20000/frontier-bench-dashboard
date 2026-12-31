@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-31T06:50:41Z",
+ "generated_at": "2026-12-31T16:30:58Z",
  "models": [
   {
    "source": "lmarena",
@@ -194,11 +194,11 @@
    ],
    "suggestions": [
     {
-     "model_id": "deepseek-v4-pro",
+     "model_id": "deepseek-v4-pro-0813",
      "similarity": 0.75
     },
     {
-     "model_id": "deepseek-v4-pro-0813",
+     "model_id": "deepseek-v4-pro",
      "similarity": 0.75
     },
     {
@@ -217,15 +217,15 @@
    ],
    "suggestions": [
     {
-     "model_id": "gpt-3-5-turbo-nov-2023",
-     "similarity": 0.75
-    },
-    {
-     "model_id": "gpt-3-5-turbo-instruct",
-     "similarity": 0.75
-    },
-    {
      "model_id": "gpt-3-5-turbo-jun-2023",
+     "similarity": 0.75
+    },
+    {
+     "model_id": "gpt-3-5-turbo-jan-2024",
+     "similarity": 0.75
+    },
+    {
+     "model_id": "gpt-3-5-turbo-mar-2023",
      "similarity": 0.75
     }
    ]
@@ -260,7 +260,7 @@
    ],
    "suggestions": [
     {
-     "model_id": "gpt-4o-jan-2025",
+     "model_id": "gpt-4o-mar-2025",
      "similarity": 1.0
     },
     {
@@ -268,7 +268,7 @@
      "similarity": 1.0
     },
     {
-     "model_id": "gpt-4o-mar-2025",
+     "model_id": "gpt-4o-jan-2025",
      "similarity": 1.0
     }
    ]
@@ -306,15 +306,15 @@
    ],
    "suggestions": [
     {
-     "model_id": "deepseek-v4-flash",
-     "similarity": 0.75
-    },
-    {
      "model_id": "deepseek-v4-flash-0731",
      "similarity": 0.75
     },
     {
-     "model_id": "deepseek-v4-1-flash-1214",
+     "model_id": "deepseek-v4-flash",
+     "similarity": 0.75
+    },
+    {
+     "model_id": "deepseek-v4-1-flash-1017",
      "similarity": 0.6
     }
    ]
@@ -461,11 +461,11 @@
    ],
    "suggestions": [
     {
-     "model_id": "deepseek-v3-2-exp",
+     "model_id": "deepseek-v3-2",
      "similarity": 1.0
     },
     {
-     "model_id": "deepseek-v3-2",
+     "model_id": "deepseek-v3-2-exp",
      "similarity": 1.0
     },
     {
@@ -484,11 +484,11 @@
    ],
    "suggestions": [
     {
-     "model_id": "deepseek-v3-2-exp",
+     "model_id": "deepseek-v3-2",
      "similarity": 1.0
     },
     {
-     "model_id": "deepseek-v3-2",
+     "model_id": "deepseek-v3-2-exp",
      "similarity": 1.0
     },
     {
@@ -507,11 +507,11 @@
    ],
    "suggestions": [
     {
-     "model_id": "deepseek-v3-2-exp",
+     "model_id": "deepseek-v3-2",
      "similarity": 1.0
     },
     {
-     "model_id": "deepseek-v3-2",
+     "model_id": "deepseek-v3-2-exp",
      "similarity": 1.0
     },
     {
@@ -553,11 +553,11 @@
    ],
    "suggestions": [
     {
-     "model_id": "deepseek-v3-2-exp",
+     "model_id": "deepseek-v3-2",
      "similarity": 1.0
     },
     {
-     "model_id": "deepseek-v3-2",
+     "model_id": "deepseek-v3-2-exp",
      "similarity": 1.0
     },
     {
@@ -852,11 +852,11 @@
    ],
    "suggestions": [
     {
-     "model_id": "deepseek-v3",
+     "model_id": "deepseek-v3-mar-2025",
      "similarity": 1.0
     },
     {
-     "model_id": "deepseek-v3-mar-2025",
+     "model_id": "deepseek-v3",
      "similarity": 1.0
     },
     {
@@ -1021,7 +1021,7 @@
      "similarity": 1.0
     },
     {
-     "model_id": "gemini-2-5-flash-may-2025",
+     "model_id": "gemini-2-5-flash-apr-2025",
      "similarity": 0.833
     }
    ]
@@ -1067,7 +1067,7 @@
      "similarity": 1.0
     },
     {
-     "model_id": "gemini-2-5-flash-may-2025",
+     "model_id": "gemini-2-5-flash-apr-2025",
      "similarity": 0.833
     }
    ]
@@ -1235,11 +1235,11 @@
    ],
    "suggestions": [
     {
-     "model_id": "deepseek-v3",
+     "model_id": "deepseek-v3-mar-2025",
      "similarity": 1.0
     },
     {
-     "model_id": "deepseek-v3-mar-2025",
+     "model_id": "deepseek-v3",
      "similarity": 1.0
     },
     {
@@ -1282,11 +1282,11 @@
      "similarity": 1.0
     },
     {
-     "model_id": "gemini-1-5-pro-feb-2024",
+     "model_id": "gemini-1-5-pro-sept-2024",
      "similarity": 1.0
     },
     {
-     "model_id": "gemini-1-5-pro-sept-2024",
+     "model_id": "gemini-1-5-pro-feb-2024",
      "similarity": 1.0
     }
    ]
@@ -1414,11 +1414,11 @@
    ],
    "suggestions": [
     {
-     "model_id": "gpt-4o-jan-2025",
+     "model_id": "gpt-4o-mar-2025",
      "similarity": 1.0
     },
     {
-     "model_id": "gpt-4o-mar-2025",
+     "model_id": "gpt-4o-aug-2024",
      "similarity": 1.0
     },
     {
@@ -1437,11 +1437,11 @@
    ],
    "suggestions": [
     {
-     "model_id": "qwen-plus-jan-2025",
+     "model_id": "qwen-plus-apr-2025",
      "similarity": 1.0
     },
     {
-     "model_id": "qwen-plus-apr-2025",
+     "model_id": "qwen-plus-jan-2025",
      "similarity": 1.0
     },
     {
@@ -1579,11 +1579,11 @@
    ],
    "suggestions": [
     {
-     "model_id": "gpt-4o-jan-2025",
+     "model_id": "gpt-4o-mar-2025",
      "similarity": 1.0
     },
     {
-     "model_id": "gpt-4o-mar-2025",
+     "model_id": "gpt-4o-aug-2024",
      "similarity": 1.0
     },
     {
@@ -1602,11 +1602,11 @@
    ],
    "suggestions": [
     {
-     "model_id": "grok-2-dec-2024",
+     "model_id": "grok-2-aug-2024",
      "similarity": 1.0
     },
     {
-     "model_id": "grok-2-aug-2024",
+     "model_id": "grok-2-dec-2024",
      "similarity": 1.0
     },
     {
@@ -1735,11 +1735,11 @@
      "similarity": 1.0
     },
     {
-     "model_id": "gemini-1-5-pro-feb-2024",
+     "model_id": "gemini-1-5-pro-sept-2024",
      "similarity": 1.0
     },
     {
-     "model_id": "gemini-1-5-pro-sept-2024",
+     "model_id": "gemini-1-5-pro-feb-2024",
      "similarity": 1.0
     }
    ]
@@ -2433,7 +2433,7 @@
      "similarity": 0.5
     },
     {
-     "model_id": "gemini-1-5-pro-feb-2024",
+     "model_id": "gemini-1-5-pro-sept-2024",
      "similarity": 0.5
     }
    ]
@@ -2488,15 +2488,15 @@
    ],
    "suggestions": [
     {
-     "model_id": "gpt-3-5-turbo-nov-2023",
-     "similarity": 1.0
-    },
-    {
-     "model_id": "gpt-3-5-turbo-instruct",
-     "similarity": 1.0
-    },
-    {
      "model_id": "gpt-3-5-turbo-jun-2023",
+     "similarity": 1.0
+    },
+    {
+     "model_id": "gpt-3-5-turbo-jan-2024",
+     "similarity": 1.0
+    },
+    {
+     "model_id": "gpt-3-5-turbo-mar-2023",
      "similarity": 1.0
     }
    ]
@@ -2519,7 +2519,7 @@
      "similarity": 0.5
     },
     {
-     "model_id": "gemini-1-5-pro-feb-2024",
+     "model_id": "gemini-1-5-pro-sept-2024",
      "similarity": 0.5
     }
    ]
@@ -2592,15 +2592,15 @@
    ],
    "suggestions": [
     {
-     "model_id": "gpt-3-5-turbo-nov-2023",
-     "similarity": 1.0
-    },
-    {
-     "model_id": "gpt-3-5-turbo-instruct",
-     "similarity": 1.0
-    },
-    {
      "model_id": "gpt-3-5-turbo-jun-2023",
+     "similarity": 1.0
+    },
+    {
+     "model_id": "gpt-3-5-turbo-jan-2024",
+     "similarity": 1.0
+    },
+    {
+     "model_id": "gpt-3-5-turbo-mar-2023",
      "similarity": 1.0
     }
    ]
@@ -4064,11 +4064,11 @@
    ],
    "suggestions": [
     {
-     "model_id": "flint",
+     "model_id": "flint-q4-1-gguf",
      "similarity": 1.0
     },
     {
-     "model_id": "flint-q4-1-gguf",
+     "model_id": "flint",
      "similarity": 1.0
     }
    ]
@@ -4182,18 +4182,28 @@
    ],
    "suggestions": [
     {
-     "model_id": "deepseek-v4-flash",
-     "similarity": 0.75
-    },
-    {
      "model_id": "deepseek-v4-flash-0731",
      "similarity": 0.75
     },
     {
-     "model_id": "deepseek-v4-1-flash-1214",
+     "model_id": "deepseek-v4-flash",
+     "similarity": 0.75
+    },
+    {
+     "model_id": "deepseek-v4-1-flash-1017",
      "similarity": 0.6
     }
    ]
+  },
+  {
+   "source": "swebench",
+   "name": "KAT-Coder",
+   "count": 1,
+   "best_score": 76.4,
+   "benchmarks": [
+    "swe-bench-verified"
+   ],
+   "suggestions": []
   },
   {
    "source": "livebench",
@@ -4331,6 +4341,29 @@
   },
   {
    "source": "swebench",
+   "name": "Qwen-Plus",
+   "count": 1,
+   "best_score": 60.8,
+   "benchmarks": [
+    "swe-bench-verified"
+   ],
+   "suggestions": [
+    {
+     "model_id": "qwen-plus-apr-2025",
+     "similarity": 1.0
+    },
+    {
+     "model_id": "qwen-plus-jan-2025",
+     "similarity": 1.0
+    },
+    {
+     "model_id": "qwen-3-5-plus-hosted-397b-a17b",
+     "similarity": 0.5
+    }
+   ]
+  },
+  {
+   "source": "swebench",
    "name": "Qwen3-Coder-30B-A3B-Instruct",
    "count": 3,
    "best_score": 60.4,
@@ -4424,11 +4457,11 @@
    ],
    "suggestions": [
     {
-     "model_id": "baichuan2-13b",
+     "model_id": "baichuan2-13b-chat",
      "similarity": 1.0
     },
     {
-     "model_id": "baichuan2-13b-chat",
+     "model_id": "baichuan2-13b",
      "similarity": 1.0
     }
    ]
@@ -4624,11 +4657,11 @@
    ],
    "suggestions": [
     {
-     "model_id": "gpt-4o-jan-2025",
+     "model_id": "gpt-4o-mar-2025",
      "similarity": 1.0
     },
     {
-     "model_id": "gpt-4o-mar-2025",
+     "model_id": "gpt-4o-aug-2024",
      "similarity": 1.0
     },
     {
@@ -4790,11 +4823,11 @@
    ],
    "suggestions": [
     {
-     "model_id": "gpt-4o-jan-2025",
+     "model_id": "gpt-4o-mar-2025",
      "similarity": 1.0
     },
     {
-     "model_id": "gpt-4o-mar-2025",
+     "model_id": "gpt-4o-aug-2024",
      "similarity": 1.0
     },
     {
@@ -4922,11 +4955,11 @@
    ],
    "suggestions": [
     {
-     "model_id": "deepseek-v4-1-flash-1214",
+     "model_id": "deepseek-v4-1-flash-1017",
      "similarity": 0.571
     },
     {
-     "model_id": "deepseek-v4-1-flash-1017",
+     "model_id": "deepseek-v4-1-flash-1214",
      "similarity": 0.571
     },
     {
@@ -5106,11 +5139,11 @@
    ],
    "suggestions": [
     {
-     "model_id": "deepseek-v4-1-flash-1214",
+     "model_id": "deepseek-v4-1-flash-1017",
      "similarity": 0.571
     },
     {
-     "model_id": "deepseek-v4-1-flash-1017",
+     "model_id": "deepseek-v4-1-flash-1214",
      "similarity": 0.571
     },
     {
@@ -5215,11 +5248,11 @@
    ],
    "suggestions": [
     {
-     "model_id": "deepseek-v4-1-flash-1214",
+     "model_id": "deepseek-v4-1-flash-1017",
      "similarity": 0.667
     },
     {
-     "model_id": "deepseek-v4-1-flash-1017",
+     "model_id": "deepseek-v4-1-flash-1214",
      "similarity": 0.667
     },
     {
@@ -5238,11 +5271,11 @@
    ],
    "suggestions": [
     {
-     "model_id": "deepseek-v4-1-flash-1214",
+     "model_id": "deepseek-v4-1-flash-1017",
      "similarity": 0.667
     },
     {
-     "model_id": "deepseek-v4-1-flash-1017",
+     "model_id": "deepseek-v4-1-flash-1214",
      "similarity": 0.667
     },
     {
@@ -5284,11 +5317,11 @@
    ],
    "suggestions": [
     {
-     "model_id": "deepseek-v4-1-flash-1214",
+     "model_id": "deepseek-v4-1-flash-1017",
      "similarity": 0.667
     },
     {
-     "model_id": "deepseek-v4-1-flash-1017",
+     "model_id": "deepseek-v4-1-flash-1214",
      "similarity": 0.667
     },
     {
@@ -5430,11 +5463,11 @@
      "similarity": 1.0
     },
     {
-     "model_id": "gemini-1-5-pro-feb-2024",
+     "model_id": "gemini-1-5-pro-sept-2024",
      "similarity": 1.0
     },
     {
-     "model_id": "gemini-1-5-pro-sept-2024",
+     "model_id": "gemini-1-5-pro-feb-2024",
      "similarity": 1.0
     }
    ]
@@ -5533,11 +5566,11 @@
    ],
    "suggestions": [
     {
-     "model_id": "deepseek-v4-1-flash-1214",
+     "model_id": "deepseek-v4-1-flash-1017",
      "similarity": 0.667
     },
     {
-     "model_id": "deepseek-v4-1-flash-1017",
+     "model_id": "deepseek-v4-1-flash-1214",
      "similarity": 0.667
     },
     {
@@ -5571,15 +5604,15 @@
    ],
    "suggestions": [
     {
-     "model_id": "gpt-3-5-turbo-nov-2023",
-     "similarity": 0.75
-    },
-    {
-     "model_id": "gpt-3-5-turbo-instruct",
-     "similarity": 0.75
-    },
-    {
      "model_id": "gpt-3-5-turbo-jun-2023",
+     "similarity": 0.75
+    },
+    {
+     "model_id": "gpt-3-5-turbo-jan-2024",
+     "similarity": 0.75
+    },
+    {
+     "model_id": "gpt-3-5-turbo-mar-2023",
      "similarity": 0.75
     }
    ]
@@ -6119,6 +6152,14 @@
     "gpt-4o-mar-2025",
     "gpt-4o-may-2024",
     "gpt-4o-nov-2024"
+   ]
+  },
+  {
+   "source": "swebench",
+   "name": "Qwen-Plus",
+   "candidates": [
+    "qwen-plus-apr-2025",
+    "qwen-plus-jan-2025"
    ]
   }
  ],
